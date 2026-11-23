@@ -5,11 +5,11 @@ parent: Services
 
 # Inspector — AWS 뉴스
 
-총 **1건** | 최근 업데이트: 2026-10-01
+총 **1건** | 최근 업데이트: 2026-11-23
 
 ---
 
 
 ## 2026
 
-- [AWS Security Hub AI Inventory adds Azure self-hosted instance support](../../news/2026/10/2026-10-01_aws-security-hub-ai-inventory-adds-azure-self-hosted-instance-support.md) `2026-10-01`
+- [AWS Systems Manager Automation now automates operational tasks in Azure and Google Cloud](../../news/2026/11/2026-11-23_aws-systems-manager-automation-now-automates-operational-tasks-in-azure-and-goog.md) `2026-11-23`

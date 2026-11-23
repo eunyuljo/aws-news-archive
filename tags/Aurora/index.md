@@ -8,5 +8,5 @@ nav_exclude: false
 
 총 2건
 
-- [Amazon Aurora DSQL now delivers up to 50% higher write throughput](../../news/2026/11/2026-11-22_amazon-aurora-dsql-now-delivers-up-to-50-higher-write-throughput.md) `2026-11-22` [price-reduction] [new-region] [performance]
-- [Amazon Aurora MySQL 8.4.12 is now generally available](../../news/2026/11/2026-11-22_amazon-aurora-mysql-8412-is-now-generally-available.md) `2026-11-22` [GA] [price-reduction] [new-region] [performance] [security]
+- [Amazon Aurora MySQL 8.4.12 is now generally available](../../news/2026/11/2026-11-23_amazon-aurora-mysql-8412-is-now-generally-available.md) `2026-11-23` [GA] [price-reduction] [new-region] [performance] [security]
+- [Amazon Aurora serverless for MySQL now supports up to 384 ACUs](../../news/2026/11/2026-11-23_amazon-aurora-serverless-for-mysql-now-supports-up-to-384-acus.md) `2026-11-23` [new-region] [ai-ml]

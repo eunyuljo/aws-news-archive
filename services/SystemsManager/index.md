@@ -5,13 +5,12 @@ parent: Services
 
 # SystemsManager — AWS 뉴스
 
-총 **3건** | 최근 업데이트: 2026-11-22
+총 **2건** | 최근 업데이트: 2026-11-23
 
 ---
 
 
 ## 2026
 
-- [AWS Transform extends application-centric migration across the lifecycle](../../news/2026/11/2026-11-22_aws-transform-extends-application-centric-migration-across-the-lifecycle.md) `2026-11-22`
-- [AWS Transform combines migration assessment and planning in one experience](../../news/2026/11/2026-11-22_aws-transform-combines-migration-assessment-and-planning-in-one-experience.md) `2026-11-22`
-- [AWS Marketplace agent mode now helps you assess, buy, and deploy solutions](../../news/2026/11/2026-11-22_aws-marketplace-agent-mode-now-helps-you-assess-buy-and-deploy-solutions.md) `2026-11-22`
+- [AWS DevOps Agent achieves FedRAMP Class D Certification in AWS GovCloud (US-West)](../../news/2026/11/2026-11-23_aws-devops-agent-achieves-fedramp-class-d-certification-in-aws-govcloud-us-west.md) `2026-11-23`
+- [Amazon Connect Customer expands automated performance evaluations to 45 new languages](../../news/2026/11/2026-11-23_amazon-connect-customer-expands-automated-performance-evaluations-to-45-new-lang.md) `2026-11-23`

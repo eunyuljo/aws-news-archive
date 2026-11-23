@@ -6,7 +6,6 @@ nav_exclude: false
 
 # 태그: IAM
 
-총 2건
+총 1건
 
-- [Amazon Cognito now supports AWS Secrets Manager for app client secrets](../../news/2026/11/2026-11-22_amazon-cognito-now-supports-aws-secrets-manager-for-app-client-secrets.md) `2026-11-22` [new-region] [security] [ai-ml]
-- [IAM Roles Anywhere now supports aliases to simplify workload configuration](../../news/2026/11/2026-11-22_iam-roles-anywhere-now-supports-aliases-to-simplify-workload-configuration.md) `2026-11-22` [GA] [price-reduction] [new-region] [security]
+- [AWS Private CA now supports X.509 IAM condition keys](../../news/2026/11/2026-11-23_aws-private-ca-now-supports-x509-iam-condition-keys.md) `2026-11-23` [new-region] [security]
