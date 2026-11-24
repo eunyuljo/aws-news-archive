@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [AWS Compute Optimizer automation rules now support organizational units](../../news/2026/11/2026-11-23_aws-compute-optimizer-automation-rules-now-support-organizational-units.md) `2026-11-23` [price-reduction] [new-region] [performance]
+- [AWS Compute Optimizer automation rules now support organizational units](../../news/2026/11/2026-11-24_aws-compute-optimizer-automation-rules-now-support-organizational-units.md) `2026-11-24` [price-reduction] [new-region] [performance]

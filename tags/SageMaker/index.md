@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [Amazon SageMaker AI now detects rising response times, idle GPUs, and missed optimizations on your generative AI inference endpoints](../../news/2026/11/2026-11-20_amazon-sagemaker-ai-now-detects-rising-response-times-idle-gpus-and-missed-optim.md) `2026-11-20` [GA] [price-reduction] [performance] [ai-ml]
+- [Amazon SageMaker AI now supports viewing capacity reservations](../../news/2026/11/2026-11-24_amazon-sagemaker-ai-now-supports-viewing-capacity-reservations.md) `2026-11-24` [new-region] [ai-ml]

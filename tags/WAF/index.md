@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [AWS Agent Registry now supports WebBotAuth bot registration](../../news/2026/11/2026-11-23_aws-agent-registry-now-supports-webbotauth-bot-registration.md) `2026-11-23` [new-region] [security]
+- [AWS WAF introduces simplified pricing](../../news/2026/11/2026-11-24_aws-waf-introduces-simplified-pricing.md) `2026-11-24` [price-reduction] [new-region] [security] [ai-ml]
