@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [Introducing time series collections for the next generation of Amazon OpenSearch Serverless](../../news/2026/11/2026-11-09_introducing-time-series-collections-for-the-next-generation-of-amazon-opensearch.md) `2026-11-09` [GA] [price-reduction] [new-region] [security]
+- [Amazon OpenSearch Serverless is now available in the Africa (Cape Town) Region](../../news/2026/11/2026-11-25_amazon-opensearch-serverless-is-now-available-in-the-africa-cape-town-region.md) `2026-11-25` [GA] [price-reduction] [new-region]

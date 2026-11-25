@@ -5,11 +5,11 @@ parent: Services
 
 # VPC — AWS 뉴스
 
-총 **1건** | 최근 업데이트: 2026-11-24
+총 **1건** | 최근 업데이트: 2026-11-25
 
 ---
 
 
 ## 2026
 
-- [AWS Network Firewall introduces automated Internet firewall in public preview](../../news/2026/11/2026-11-24_aws-network-firewall-introduces-automated-internet-firewall-in-public-preview.md) `2026-11-24`
+- [AWS Network Firewall introduces automated Internet firewall (Preview)](../../news/2026/11/2026-11-25_aws-network-firewall-introduces-automated-internet-firewall-preview.md) `2026-11-25`
