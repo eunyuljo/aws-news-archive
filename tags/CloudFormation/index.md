@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [Amazon FSx for NetApp ONTAP adds AWS CloudFormation and Console support for snapshots, clones, and data replication](../../news/2026/11/2026-11-25_amazon-fsx-for-netapp-ontap-adds-aws-cloudformation-and-console-support-for-snap.md) `2026-11-25` [GA] [new-region]
+- [Amazon FSx for NetApp ONTAP adds AWS CloudFormation and Console support for snapshots, clones, and data replication](../../news/2026/11/2026-11-26_amazon-fsx-for-netapp-ontap-adds-aws-cloudformation-and-console-support-for-snap.md) `2026-11-26` [GA] [new-region]

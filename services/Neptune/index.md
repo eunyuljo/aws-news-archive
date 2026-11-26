@@ -5,11 +5,11 @@ parent: Services
 
 # Neptune — AWS 뉴스
 
-총 **1건** | 최근 업데이트: 2026-11-25
+총 **1건** | 최근 업데이트: 2026-11-26
 
 ---
 
 
 ## 2026
 
-- [Amazon Neptune Serverless now delivers up to 30% better performance and smarter scaling](../../news/2026/11/2026-11-25_amazon-neptune-serverless-now-delivers-up-to-30-better-performance-and-smarter-s.md) `2026-11-25`
+- [Amazon Neptune Serverless now delivers up to 30% better performance and smarter scaling](../../news/2026/11/2026-11-26_amazon-neptune-serverless-now-delivers-up-to-30-better-performance-and-smarter-s.md) `2026-11-26`
