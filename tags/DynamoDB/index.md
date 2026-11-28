@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [Amazon DynamoDB vector search now supports new inline filter operators](../../news/2026/11/2026-11-27_amazon-dynamodb-vector-search-now-supports-new-inline-filter-operators.md) `2026-11-27` [price-reduction] [new-region]
+- [Amazon DynamoDB vector search now supports new inline filter operators](../../news/2026/11/2026-11-28_amazon-dynamodb-vector-search-now-supports-new-inline-filter-operators.md) `2026-11-28` [price-reduction] [new-region]

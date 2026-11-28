@@ -8,5 +8,5 @@ nav_exclude: false
 
 총 2건
 
-- [Amazon CloudFront Announces HTTP/2 Support for Connections to Origins](../../news/2026/11/2026-11-27_amazon-cloudfront-announces-http2-support-for-connections-to-origins.md) `2026-11-27` [price-reduction] [performance] [ai-ml]
-- [Amazon CloudFront is now available in the AWS European Sovereign Cloud](../../news/2026/11/2026-11-27_amazon-cloudfront-is-now-available-in-the-aws-european-sovereign-cloud.md) `2026-11-27` [GA] [new-region] [performance] [security]
+- [Amazon CloudFront Announces HTTP/2 Support for Connections to Origins](../../news/2026/11/2026-11-28_amazon-cloudfront-announces-http2-support-for-connections-to-origins.md) `2026-11-28` [price-reduction] [performance] [ai-ml]
+- [Amazon CloudFront is now available in the AWS European Sovereign Cloud](../../news/2026/11/2026-11-28_amazon-cloudfront-is-now-available-in-the-aws-european-sovereign-cloud.md) `2026-11-28` [GA] [new-region] [performance] [security]

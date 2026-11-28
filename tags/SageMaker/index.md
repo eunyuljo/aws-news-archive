@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [Amazon SageMaker AI now supports viewing capacity reservations](../../news/2026/11/2026-11-27_amazon-sagemaker-ai-now-supports-viewing-capacity-reservations.md) `2026-11-27` [new-region] [ai-ml]
+- [Amazon SageMaker AI now supports viewing capacity reservations](../../news/2026/11/2026-11-28_amazon-sagemaker-ai-now-supports-viewing-capacity-reservations.md) `2026-11-28` [new-region] [ai-ml]
