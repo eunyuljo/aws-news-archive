@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [AWS Systems Manager Automation now automates operational tasks in Azure and Google Cloud](../../news/2026/11/2026-11-28_aws-systems-manager-automation-now-automates-operational-tasks-in-azure-and-goog.md) `2026-11-28` [new-region] [security]
+- [AWS Systems Manager Automation now automates operational tasks in Azure and Google Cloud](../../news/2026/11/2026-11-29_aws-systems-manager-automation-now-automates-operational-tasks-in-azure-and-goog.md) `2026-11-29` [new-region] [security]

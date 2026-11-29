@@ -8,5 +8,5 @@ nav_exclude: false
 
 총 2건
 
-- [AWS DevOps Agent achieves FedRAMP Class D Certification in AWS GovCloud (US-West)](../../news/2026/11/2026-11-28_aws-devops-agent-achieves-fedramp-class-d-certification-in-aws-govcloud-us-west.md) `2026-11-28` [GA] [performance] [security]
-- [Amazon Connect Customer expands automated performance evaluations to 45 new languages](../../news/2026/11/2026-11-28_amazon-connect-customer-expands-automated-performance-evaluations-to-45-new-lang.md) `2026-11-28` [new-region] [performance] [ai-ml]
+- [AWS DevOps Agent achieves FedRAMP Class D Certification in AWS GovCloud (US-West)](../../news/2026/11/2026-11-29_aws-devops-agent-achieves-fedramp-class-d-certification-in-aws-govcloud-us-west.md) `2026-11-29` [GA] [performance] [security]
+- [Amazon Connect Customer expands automated performance evaluations to 45 new languages](../../news/2026/11/2026-11-29_amazon-connect-customer-expands-automated-performance-evaluations-to-45-new-lang.md) `2026-11-29` [new-region] [performance] [ai-ml]

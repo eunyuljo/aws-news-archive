@@ -5,15 +5,15 @@ parent: Services
 
 # Lambda — AWS 뉴스
 
-총 **5건** | 최근 업데이트: 2026-11-28
+총 **5건** | 최근 업데이트: 2026-11-29
 
 ---
 
 
 ## 2026
 
-- [AWS Lambda now supports a batch size of up to 10,000 messages for Amazon SQS FIFO queues](../../news/2026/11/2026-11-28_aws-lambda-now-supports-a-batch-size-of-up-to-10000-messages-for-amazon-sqs-fifo.md) `2026-11-28`
-- [AWS Lambda now provides cost optimization recommendations for Event Functions](../../news/2026/11/2026-11-28_aws-lambda-now-provides-cost-optimization-recommendations-for-event-functions.md) `2026-11-28`
-- [AWS Lambda now publishes Event Function state change events to Amazon EventBridge](../../news/2026/11/2026-11-28_aws-lambda-now-publishes-event-function-state-change-events-to-amazon-eventbridg.md) `2026-11-28`
-- [AWS CodeDeploy now supports suspending Amazon EC2 Auto Scaling processes](../../news/2026/11/2026-11-28_aws-codedeploy-now-supports-suspending-amazon-ec2-auto-scaling-processes.md) `2026-11-28`
-- [AWS Lambda now supports orchestrating MicroVMs with Lambda durable functions](../../news/2026/11/2026-11-28_aws-lambda-now-supports-orchestrating-microvms-with-lambda-durable-functions.md) `2026-11-28`
+- [AWS Lambda now supports a batch size of up to 10,000 messages for Amazon SQS FIFO queues](../../news/2026/11/2026-11-29_aws-lambda-now-supports-a-batch-size-of-up-to-10000-messages-for-amazon-sqs-fifo.md) `2026-11-29`
+- [AWS Lambda now provides cost optimization recommendations for Event Functions](../../news/2026/11/2026-11-29_aws-lambda-now-provides-cost-optimization-recommendations-for-event-functions.md) `2026-11-29`
+- [AWS Lambda now publishes Event Function state change events to Amazon EventBridge](../../news/2026/11/2026-11-29_aws-lambda-now-publishes-event-function-state-change-events-to-amazon-eventbridg.md) `2026-11-29`
+- [AWS CodeDeploy now supports suspending Amazon EC2 Auto Scaling processes](../../news/2026/11/2026-11-29_aws-codedeploy-now-supports-suspending-amazon-ec2-auto-scaling-processes.md) `2026-11-29`
+- [AWS Lambda now supports orchestrating MicroVMs with Lambda durable functions](../../news/2026/11/2026-11-29_aws-lambda-now-supports-orchestrating-microvms-with-lambda-durable-functions.md) `2026-11-29`
