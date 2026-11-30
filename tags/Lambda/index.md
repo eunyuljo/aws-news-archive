@@ -6,10 +6,8 @@ nav_exclude: false
 
 # 태그: Lambda
 
-총 5건
+총 3건
 
-- [AWS Lambda now supports a batch size of up to 10,000 messages for Amazon SQS FIFO queues](../../news/2026/11/2026-11-29_aws-lambda-now-supports-a-batch-size-of-up-to-10000-messages-for-amazon-sqs-fifo.md) `2026-11-29` [GA] [price-reduction] [new-region] [performance]
-- [AWS Lambda now provides cost optimization recommendations for Event Functions](../../news/2026/11/2026-11-29_aws-lambda-now-provides-cost-optimization-recommendations-for-event-functions.md) `2026-11-29` [GA] [price-reduction] [new-region]
-- [AWS Lambda now publishes Event Function state change events to Amazon EventBridge](../../news/2026/11/2026-11-29_aws-lambda-now-publishes-event-function-state-change-events-to-amazon-eventbridg.md) `2026-11-29` [GA] [price-reduction] [new-region]
-- [AWS CodeDeploy now supports suspending Amazon EC2 Auto Scaling processes](../../news/2026/11/2026-11-29_aws-codedeploy-now-supports-suspending-amazon-ec2-auto-scaling-processes.md) `2026-11-29` [GA] [new-region]
-- [AWS Lambda now supports orchestrating MicroVMs with Lambda durable functions](../../news/2026/11/2026-11-29_aws-lambda-now-supports-orchestrating-microvms-with-lambda-durable-functions.md) `2026-11-29` [GA] [preview] [new-region] [security] [ai-ml]
+- [AWS Lambda now supports orchestrating MicroVMs with Lambda durable functions](../../news/2026/11/2026-11-30_aws-lambda-now-supports-orchestrating-microvms-with-lambda-durable-functions.md) `2026-11-30` [GA] [preview] [new-region] [security] [ai-ml]
+- [AWS Systems Manager Cloud Extensions is now generally available](../../news/2026/11/2026-11-30_aws-systems-manager-cloud-extensions-is-now-generally-available.md) `2026-11-30` [GA] [new-region] [ai-ml]
+- [Amazon S3 Files now supports mounting from agents outside your VPC](../../news/2026/11/2026-11-30_amazon-s3-files-now-supports-mounting-from-agents-outside-your-vpc.md) `2026-11-30` [new-region] [performance] [security]

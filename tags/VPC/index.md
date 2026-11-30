@@ -6,6 +6,7 @@ nav_exclude: false
 
 # 태그: VPC
 
-총 1건
+총 2건
 
-- [AWS Network Firewall introduces automated Internet firewall (Preview)](../../news/2026/11/2026-11-29_aws-network-firewall-introduces-automated-internet-firewall-preview.md) `2026-11-29` [GA] [preview] [new-region] [security]
+- [AWS Backup now protects on-premises and self-managed workloads](../../news/2026/11/2026-11-30_aws-backup-now-protects-on-premises-and-self-managed-workloads.md) `2026-11-30` [GA] [price-reduction] [security]
+- [Amazon Virtual Private Cloud (Amazon VPC) SSE connect helps secure network access](../../news/2026/11/2026-11-30_amazon-virtual-private-cloud-amazon-vpc-sse-connect-helps-secure-network-access.md) `2026-11-30` [GA] [preview] [new-region] [security]

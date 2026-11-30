@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [Amazon Connect Customer now lets you create, manage, and search custom metrics through APIs](../../news/2026/09/2026-09-30_amazon-connect-customer-now-lets-you-create-manage-and-search-custom-metrics-thr.md) `2026-09-30`
+- [AWS Certificate Manager announces Essentials and Pro plans](../../news/2026/11/2026-11-30_aws-certificate-manager-announces-essentials-and-pro-plans.md) `2026-11-30` [new-region] [security]

@@ -5,11 +5,12 @@ parent: Services
 
 # Glue — AWS 뉴스
 
-총 **1건** | 최근 업데이트: 2026-11-20
+총 **2건** | 최근 업데이트: 2026-11-30
 
 ---
 
 
 ## 2026
 
-- [Amazon EMR Serverless introduces Flex execution](../../news/2026/11/2026-11-20_amazon-emr-serverless-introduces-flex-execution.md) `2026-11-20`
+- [AWS Glue Data Catalog adds Snowflake and Databricks integrations for search and query](../../news/2026/11/2026-11-30_aws-glue-data-catalog-adds-snowflake-and-databricks-integrations-for-search-and-.md) `2026-11-30`
+- [AWS Glue now offers AWS Graviton-based workers, delivering up to 34% lower costs](../../news/2026/11/2026-11-30_aws-glue-now-offers-aws-graviton-based-workers-delivering-up-to-34-lower-costs.md) `2026-11-30`
