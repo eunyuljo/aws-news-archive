@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [Amazon SageMaker AI now supports viewing capacity reservations](../../news/2026/11/2026-11-29_amazon-sagemaker-ai-now-supports-viewing-capacity-reservations.md) `2026-11-29` [new-region] [ai-ml]
+- [Amazon Ergo open weight foundation model is now available on Amazon Bedrock](../../news/2026/12/2026-12-02_amazon-ergo-open-weight-foundation-model-is-now-available-on-amazon-bedrock.md) `2026-12-02` [GA] [price-reduction] [new-region] [security] [ai-ml]

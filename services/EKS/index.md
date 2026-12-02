@@ -5,15 +5,15 @@ parent: Services
 
 # EKS — AWS 뉴스
 
-총 **5건** | 최근 업데이트: 2026-11-30
+총 **5건** | 최근 업데이트: 2026-12-02
 
 ---
 
 
 ## 2026
 
-- [Amazon SageMaker HyperPod now supports NCCL profiling for training jobs](../../news/2026/11/2026-11-30_amazon-sagemaker-hyperpod-now-supports-nccl-profiling-for-training-jobs.md) `2026-11-30`
-- [Amazon SageMaker HyperPod deep health check now validates training correctness](../../news/2026/11/2026-11-30_amazon-sagemaker-hyperpod-deep-health-check-now-validates-training-correctness.md) `2026-11-30`
-- [Amazon SageMaker HyperPod now detects Kubernetes issues affecting training](../../news/2026/11/2026-11-30_amazon-sagemaker-hyperpod-now-detects-kubernetes-issues-affecting-training.md) `2026-11-30`
-- [Amazon SageMaker HyperPod extends AMI auto-patching to Slurm and inference on EKS](../../news/2026/11/2026-11-30_amazon-sagemaker-hyperpod-extends-ami-auto-patching-to-slurm-and-inference-on-ek.md) `2026-11-30`
-- [Amazon SageMaker AI announces SageMaker AI optimizer, an agent-guided experience to evaluate, improve, and monitor models](../../news/2026/11/2026-11-30_amazon-sagemaker-ai-announces-sagemaker-ai-optimizer-an-agent-guided-experience-.md) `2026-11-30`
+- [Amazon SageMaker AI announces SageMaker AI optimizer, an agent-guided experience to evaluate, improve, and monitor models](../../news/2026/12/2026-12-02_amazon-sagemaker-ai-announces-sagemaker-ai-optimizer-an-agent-guided-experience-.md) `2026-12-02`
+- [AWS Identity and Access Management (IAM) announces support for agent and workload identity (preview)](../../news/2026/12/2026-12-02_aws-identity-and-access-management-iam-announces-support-for-agent-and-workload-.md) `2026-12-02`
+- [Amazon EKS announces support for agent and workload identity (Preview)](../../news/2026/12/2026-12-02_amazon-eks-announces-support-for-agent-and-workload-identity-preview.md) `2026-12-02`
+- [Introducing AWS Continuum for agents (Gated Preview)](../../news/2026/12/2026-12-02_introducing-aws-continuum-for-agents-gated-preview.md) `2026-12-02`
+- [AWS Agent Registry now includes fleet view for centralized agent governance](../../news/2026/12/2026-12-02_aws-agent-registry-now-includes-fleet-view-for-centralized-agent-governance.md) `2026-12-02`

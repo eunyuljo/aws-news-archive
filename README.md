@@ -23,16 +23,16 @@ aws-news-archive/
 
 - **전체 뉴스:** 100건
 - **수집 서비스:** 22개
-- **마지막 업데이트:** 2026-11-30 22:15 UTC
+- **마지막 업데이트:** 2026-12-02 06:43 UTC
 
 ## 많이 업데이트된 서비스 TOP 5
 
 | 서비스 | 뉴스 수 |
 |--------|---------|
-| [S3](./services/S3/index.md) | 17 |
-| [RDS](./services/RDS/index.md) | 15 |
-| [EC2](./services/EC2/index.md) | 14 |
-| [Config](./services/Config/index.md) | 6 |
+| [S3](./services/S3/index.md) | 21 |
+| [EC2](./services/EC2/index.md) | 13 |
+| [RDS](./services/RDS/index.md) | 8 |
+| [CloudWatch](./services/CloudWatch/index.md) | 7 |
 | [Bedrock](./services/Bedrock/index.md) | 6 |
 
 ## 전체 서비스 목록

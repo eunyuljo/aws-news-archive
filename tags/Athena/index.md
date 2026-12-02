@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [Amazon Connect Customer now provides routing step data in the analytics data lake](../../news/2026/10/2026-10-02_amazon-connect-customer-now-provides-routing-step-data-in-the-analytics-data-lak.md) `2026-10-02` [new-region]
+- [Amazon Athena powered by DuckDB, now available in preview](../../news/2026/12/2026-12-02_amazon-athena-powered-by-duckdb-now-available-in-preview.md) `2026-12-02` [GA] [preview] [price-reduction] [new-region] [performance]

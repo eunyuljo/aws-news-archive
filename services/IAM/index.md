@@ -5,15 +5,16 @@ parent: Services
 
 # IAM — AWS 뉴스
 
-총 **5건** | 최근 업데이트: 2026-11-30
+총 **6건** | 최근 업데이트: 2026-12-02
 
 ---
 
 
 ## 2026
 
-- [AWS Sign-In introduces configurable Sign-in duration of up to 90 days](../../news/2026/11/2026-11-30_aws-sign-in-introduces-configurable-sign-in-duration-of-up-to-90-days.md) `2026-11-30`
-- [AWS IAM extends trusted identity propagation to IAM federation and IAM Roles Anywhere, and simplifies it in IAM Identity Center](../../news/2026/11/2026-11-30_aws-iam-extends-trusted-identity-propagation-to-iam-federation-and-iam-roles-any.md) `2026-11-30`
-- [AWS announces the public preview of AWS IAM Credential Broker](../../news/2026/11/2026-11-30_aws-announces-the-public-preview-of-aws-iam-credential-broker.md) `2026-11-30`
-- [Find, buy, and pull premium container content on Amazon ECR Public](../../news/2026/11/2026-11-30_find-buy-and-pull-premium-container-content-on-amazon-ecr-public.md) `2026-11-30`
-- [New features for AWS Quick include Kiro integration and a shared license](../../news/2026/11/2026-11-30_new-features-for-aws-quick-include-kiro-integration-and-a-shared-license.md) `2026-11-30`
+- [AWS announces the public preview of AWS IAM Credential Broker](../../news/2026/12/2026-12-02_aws-announces-the-public-preview-of-aws-iam-credential-broker.md) `2026-12-02`
+- [Find, buy, and pull premium container content on Amazon ECR Public](../../news/2026/12/2026-12-02_find-buy-and-pull-premium-container-content-on-amazon-ecr-public.md) `2026-12-02`
+- [New features for AWS Quick include Kiro integration and a shared license](../../news/2026/12/2026-12-02_new-features-for-aws-quick-include-kiro-integration-and-a-shared-license.md) `2026-12-02`
+- [AWS Greenlight (Preview)](../../news/2026/12/2026-12-02_aws-greenlight-preview.md) `2026-12-02`
+- [AWS announces AI cost governance in AWS Billing and Cost Management](../../news/2026/12/2026-12-02_aws-announces-ai-cost-governance-in-aws-billing-and-cost-management.md) `2026-12-02`
+- [Service-affiliated operating mode is now generally available for AWS Private CA](../../news/2026/12/2026-12-02_service-affiliated-operating-mode-is-now-generally-available-for-aws-private-ca.md) `2026-12-02`

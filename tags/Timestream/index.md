@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [Amazon Timestream for InfluxDB 3 now supports heterogeneous clusters](../../news/2026/11/2026-11-30_amazon-timestream-for-influxdb-3-now-supports-heterogeneous-clusters.md) `2026-11-30` [price-reduction] [new-region]
+- [Amazon Timestream for InfluxDB 3 now supports heterogeneous clusters](../../news/2026/12/2026-12-02_amazon-timestream-for-influxdb-3-now-supports-heterogeneous-clusters.md) `2026-12-02` [price-reduction] [new-region]

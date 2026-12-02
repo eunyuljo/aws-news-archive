@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [AWS Clean Rooms supports writing PySpark job results to intermediate tables](../../news/2026/11/2026-11-20_aws-clean-rooms-supports-writing-pyspark-job-results-to-intermediate-tables.md) `2026-11-20` [GA] [new-region] [ai-ml]
+- [AWS announces preview of AWS Credential Daemon for on-host credentials management](../../news/2026/12/2026-12-02_aws-announces-preview-of-aws-credential-daemon-for-on-host-credentials-managemen.md) `2026-12-02` [preview] [security] [ai-ml]
