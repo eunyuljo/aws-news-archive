@@ -1,0 +1,24 @@
+---
+title: "Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions"
+date: "2026-12-03"
+service: "Config"
+link: "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/"
+tags: ["Config", "2026", "price-reduction", "new-region"]
+nav_exclude: true
+---
+
+# Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions
+
+**날짜:** 2026년 12월 03일
+**서비스:** Config
+**링크:** https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/
+
+## 내용
+
+Amazon Simple Email Service (SES) today announces Global Shared Delivery, a new capability that lets your email benefit from warmed shared IP addresses that SES operates across AWS Regions. This gives your email better inbox placement and deliverability that scales with your sending, automatically and at no additional cost. 
+Mailbox providers such as Gmail, Yahoo, and Outlook consider the reputation of the sending IP address when deciding whether to accept a message. Until now, the shared IP addresses behind your sending were limited to the AWS Region you sent from. With Global Shared Delivery, SES prefers a shared IP address in the AWS Region that you send from. If it improves deliverability, SES might instead choose one with established sending history in another AWS Region. Your email is still accepted, processed, and logged in the AWS Region that you send from. 
+Global Shared Delivery is enabled by default for accounts that start using Amazon SES in an AWS Region on or after November 19, 2026. Existing customers can enable it from the Account dashboard in the SES console or with a single API call, and can also control it at the individual configuration set level. It is available today in all commercial AWS Regions where Amazon SES is offered. To learn more, see Global Shared Delivery in the Amazon SES Developer Guide.
+
+## 핵심 요약
+
+요약 미지원

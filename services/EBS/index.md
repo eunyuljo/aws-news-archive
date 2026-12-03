@@ -5,15 +5,15 @@ parent: Services
 
 # EBS — AWS 뉴스
 
-총 **5건** | 최근 업데이트: 2026-12-02
+총 **5건** | 최근 업데이트: 2026-12-03
 
 ---
 
 
 ## 2026
 
-- [Amazon Connect Customer now enables you to validate experiences with simulated end-customers](../../news/2026/12/2026-12-02_amazon-connect-customer-now-enables-you-to-validate-experiences-with-simulated-e.md) `2026-12-02`
-- [Amazon Connect Customer now supports embedding step-by-step guides on your website](../../news/2026/12/2026-12-02_amazon-connect-customer-now-supports-embedding-step-by-step-guides-on-your-websi.md) `2026-12-02`
-- [AWS Transform now supports EBS Adaptive Volumes](../../news/2026/12/2026-12-02_aws-transform-now-supports-ebs-adaptive-volumes.md) `2026-12-02`
-- [AWS Elastic Disaster Recovery now supports Amazon EBS multi-AZ volumes](../../news/2026/12/2026-12-02_aws-elastic-disaster-recovery-now-supports-amazon-ebs-multi-az-volumes.md) `2026-12-02`
-- [Amazon EBS now supports multi-Availability Zone volumes](../../news/2026/12/2026-12-02_amazon-ebs-now-supports-multi-availability-zone-volumes.md) `2026-12-02`
+- [Amazon Connect Customer now supports embedding step-by-step guides on your website](../../news/2026/12/2026-12-03_amazon-connect-customer-now-supports-embedding-step-by-step-guides-on-your-websi.md) `2026-12-03`
+- [Amazon Connect Customer now enables you to validate experiences with simulated end-customers](../../news/2026/12/2026-12-03_amazon-connect-customer-now-enables-you-to-validate-experiences-with-simulated-e.md) `2026-12-03`
+- [AWS Transform now supports EBS Adaptive Volumes](../../news/2026/12/2026-12-03_aws-transform-now-supports-ebs-adaptive-volumes.md) `2026-12-03`
+- [AWS Elastic Disaster Recovery now supports Amazon EBS multi-AZ volumes](../../news/2026/12/2026-12-03_aws-elastic-disaster-recovery-now-supports-amazon-ebs-multi-az-volumes.md) `2026-12-03`
+- [Amazon EBS now supports multi-Availability Zone volumes](../../news/2026/12/2026-12-03_amazon-ebs-now-supports-multi-availability-zone-volumes.md) `2026-12-03`
