@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [Amazon OpenSearch Service now supports trillion-scale vector search with fast, accurate results](../../news/2026/12/2026-12-03_amazon-opensearch-service-now-supports-trillion-scale-vector-search-with-fast-ac.md) `2026-12-03` [price-reduction] [new-region] [performance]
+- [Amazon OpenSearch Service now supports trillion-scale vector search with fast, accurate results](../../news/2026/12/2026-12-04_amazon-opensearch-service-now-supports-trillion-scale-vector-search-with-fast-ac.md) `2026-12-04` [price-reduction] [new-region] [performance]

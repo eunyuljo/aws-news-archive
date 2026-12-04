@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity](../../news/2026/12/2026-12-03_aws-cloudformation-and-cdk-expand-aws-managed-proactive-controls-for-data-protec.md) `2026-12-03` [preview] [new-region] [security] [ai-ml]
+- [AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity](../../news/2026/12/2026-12-04_aws-cloudformation-and-cdk-expand-aws-managed-proactive-controls-for-data-protec.md) `2026-12-04` [preview] [new-region] [security] [ai-ml]
