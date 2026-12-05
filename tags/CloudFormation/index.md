@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [AWS Ops Agent integrates with Well-Architected optimization](../../news/2026/12/2026-12-04_aws-ops-agent-integrates-with-well-architected-optimization.md) `2026-12-04` [price-reduction] [new-region] [performance] [security]
+- [AWS Ops Agent integrates with Well-Architected optimization](../../news/2026/12/2026-12-05_aws-ops-agent-integrates-with-well-architected-optimization.md) `2026-12-05` [price-reduction] [new-region] [performance] [security]
