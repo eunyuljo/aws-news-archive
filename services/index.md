@@ -6,7 +6,7 @@ has_children: true
 
 # AWS 서비스별 뉴스 인덱스
 
-최근 업데이트: 2026-12-05
+최근 업데이트: 2026-12-06
 
 ---
 
@@ -14,10 +14,10 @@ has_children: true
 |--------|---------|
 | [S3](./S3/index.md) | 20 |
 | [EC2](./EC2/index.md) | 11 |
-| [Config](./Config/index.md) | 8 |
+| [Bedrock](./Bedrock/index.md) | 8 |
 | [IAM](./IAM/index.md) | 8 |
-| [Bedrock](./Bedrock/index.md) | 7 |
 | [CloudWatch](./CloudWatch/index.md) | 7 |
+| [Config](./Config/index.md) | 7 |
 | [RDS](./RDS/index.md) | 7 |
 | [General](./General/index.md) | 6 |
 | [EBS](./EBS/index.md) | 5 |

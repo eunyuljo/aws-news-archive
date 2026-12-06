@@ -9,19 +9,19 @@ has_children: true
 | 태그 | 건수 |
 |------|------|
 | [2026](./2026/index.md) | 100 |
-| [new-region](./new-region/index.md) | 82 |
+| [new-region](./new-region/index.md) | 83 |
 | [preview](./preview/index.md) | 47 |
 | [security](./security/index.md) | 47 |
 | [ai-ml](./ai-ml/index.md) | 42 |
-| [GA](./GA/index.md) | 38 |
-| [performance](./performance/index.md) | 33 |
+| [GA](./GA/index.md) | 39 |
+| [performance](./performance/index.md) | 34 |
 | [price-reduction](./price-reduction/index.md) | 32 |
 | [S3](./S3/index.md) | 20 |
 | [EC2](./EC2/index.md) | 11 |
-| [Config](./Config/index.md) | 8 |
+| [Bedrock](./Bedrock/index.md) | 8 |
 | [IAM](./IAM/index.md) | 8 |
-| [Bedrock](./Bedrock/index.md) | 7 |
 | [CloudWatch](./CloudWatch/index.md) | 7 |
+| [Config](./Config/index.md) | 7 |
 | [RDS](./RDS/index.md) | 7 |
 | [General](./General/index.md) | 6 |
 | [EBS](./EBS/index.md) | 5 |

@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [AWS announces preview of AWS Credential Daemon for on-host credentials management](../../news/2026/12/2026-12-05_aws-announces-preview-of-aws-credential-daemon-for-on-host-credentials-managemen.md) `2026-12-05` [preview] [security] [ai-ml]
+- [AWS announces preview of AWS Credential Daemon for on-host credentials management](../../news/2026/12/2026-12-06_aws-announces-preview-of-aws-credential-daemon-for-on-host-credentials-managemen.md) `2026-12-06` [preview] [security] [ai-ml]
