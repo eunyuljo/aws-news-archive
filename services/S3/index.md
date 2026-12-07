@@ -5,30 +5,30 @@ parent: Services
 
 # S3 — AWS 뉴스
 
-총 **20건** | 최근 업데이트: 2026-12-06
+총 **20건** | 최근 업데이트: 2026-12-07
 
 ---
 
 
 ## 2026
 
-- [Amazon SageMaker Unified Studio introduces system tables for domain resources and user profiles](../../news/2026/12/2026-12-06_amazon-sagemaker-unified-studio-introduces-system-tables-for-domain-resources-an.md) `2026-12-06`
-- [AWS expands system tables to 20 AWS services and adds analytics visualizations](../../news/2026/12/2026-12-06_aws-expands-system-tables-to-20-aws-services-and-adds-analytics-visualizations.md) `2026-12-06`
-- [Amazon WorkSpaces now lets people and AI agents collaborate side by side, securely, from first login (Preview)](../../news/2026/12/2026-12-06_amazon-workspaces-now-lets-people-and-ai-agents-collaborate-side-by-side-securel.md) `2026-12-06`
-- [Amazon EMR introduces system tables for observability, auditing, and usage analytics](../../news/2026/12/2026-12-06_amazon-emr-introduces-system-tables-for-observability-auditing-and-usage-analyti.md) `2026-12-06`
-- [Amazon Bedrock AgentCore runtime adds x86 support](../../news/2026/12/2026-12-06_amazon-bedrock-agentcore-runtime-adds-x86-support.md) `2026-12-06`
-- [Amazon S3 Storage Lens now supports metrics for S3 Tables](../../news/2026/12/2026-12-06_amazon-s3-storage-lens-now-supports-metrics-for-s3-tables.md) `2026-12-06`
-- [Amazon S3 now supports reading parts of multipart uploads in progress](../../news/2026/12/2026-12-06_amazon-s3-now-supports-reading-parts-of-multipart-uploads-in-progress.md) `2026-12-06`
-- [Amazon S3 Tables now support writing rows directly into Apache Iceberg tables at up to 80% lower cost](../../news/2026/12/2026-12-06_amazon-s3-tables-now-support-writing-rows-directly-into-apache-iceberg-tables-at.md) `2026-12-06`
-- [Amazon S3 Metadata removes the monthly fee for live inventory tables](../../news/2026/12/2026-12-06_amazon-s3-metadata-removes-the-monthly-fee-for-live-inventory-tables.md) `2026-12-06`
-- [Amazon S3 now supports setting S3 Intelligent-Tiering as the default storage class](../../news/2026/12/2026-12-06_amazon-s3-now-supports-setting-s3-intelligent-tiering-as-the-default-storage-cla.md) `2026-12-06`
-- [AWS simplifies trusted identity propagation (TIP) and extends it to IAM federation across analytics and storage](../../news/2026/12/2026-12-06_aws-simplifies-trusted-identity-propagation-tip-and-extends-it-to-iam-federation.md) `2026-12-06`
-- [AWS Glue Data Catalog now supports automatic metadata ingestion, annotation, and semantic search for your datasets](../../news/2026/12/2026-12-06_aws-glue-data-catalog-now-supports-automatic-metadata-ingestion-annotation-and-s.md) `2026-12-06`
-- [AWS Glue 6.1 delivers up to 40% lower costs with built-in lineage, system tables, and improved Iceberg materialized views](../../news/2026/12/2026-12-06_aws-glue-61-delivers-up-to-40-lower-costs-with-built-in-lineage-system-tables-an.md) `2026-12-06`
-- [Reintroducing AWS Amplify for web apps that go live in under a minute](../../news/2026/12/2026-12-06_reintroducing-aws-amplify-for-web-apps-that-go-live-in-under-a-minute.md) `2026-12-06`
-- [Amazon Bedrock Gateway and smart routing are now available in gated preview](../../news/2026/12/2026-12-06_amazon-bedrock-gateway-and-smart-routing-are-now-available-in-gated-preview.md) `2026-12-06`
-- [AWS Context is now generally available](../../news/2026/12/2026-12-06_aws-context-is-now-generally-available.md) `2026-12-06`
-- [Amazon Redshift extension for DuckDB brings warehouse scale to local SQL](../../news/2026/12/2026-12-06_amazon-redshift-extension-for-duckdb-brings-warehouse-scale-to-local-sql.md) `2026-12-06`
-- [Amazon Redshift Serverless now lets you run SQL within seconds with no setup](../../news/2026/12/2026-12-06_amazon-redshift-serverless-now-lets-you-run-sql-within-seconds-with-no-setup.md) `2026-12-06`
-- [Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol & GPT-6 Luna from OpenAI are now available on Amazon Bedrock](../../news/2026/12/2026-12-06_daybreak-red-gpt-6-cyber-and-daybreak-blue-gpt-6-sol-gpt-6-luna-from-openai-are-.md) `2026-12-06`
-- [Aurora PostgreSQL now supports integration with Amazon S3 Tables (Preview)](../../news/2026/12/2026-12-06_aurora-postgresql-now-supports-integration-with-amazon-s3-tables-preview.md) `2026-12-06`
+- [Amazon EMR introduces system tables for observability, auditing, and usage analytics](../../news/2026/12/2026-12-07_amazon-emr-introduces-system-tables-for-observability-auditing-and-usage-analyti.md) `2026-12-07`
+- [Amazon Bedrock AgentCore runtime adds x86 support](../../news/2026/12/2026-12-07_amazon-bedrock-agentcore-runtime-adds-x86-support.md) `2026-12-07`
+- [Amazon S3 Tables now support writing rows directly into Apache Iceberg tables at up to 80% lower cost](../../news/2026/12/2026-12-07_amazon-s3-tables-now-support-writing-rows-directly-into-apache-iceberg-tables-at.md) `2026-12-07`
+- [Amazon S3 now supports reading parts of multipart uploads in progress](../../news/2026/12/2026-12-07_amazon-s3-now-supports-reading-parts-of-multipart-uploads-in-progress.md) `2026-12-07`
+- [Amazon S3 Storage Lens now supports metrics for S3 Tables](../../news/2026/12/2026-12-07_amazon-s3-storage-lens-now-supports-metrics-for-s3-tables.md) `2026-12-07`
+- [Amazon S3 Metadata removes the monthly fee for live inventory tables](../../news/2026/12/2026-12-07_amazon-s3-metadata-removes-the-monthly-fee-for-live-inventory-tables.md) `2026-12-07`
+- [Amazon S3 now supports setting S3 Intelligent-Tiering as the default storage class](../../news/2026/12/2026-12-07_amazon-s3-now-supports-setting-s3-intelligent-tiering-as-the-default-storage-cla.md) `2026-12-07`
+- [AWS simplifies trusted identity propagation (TIP) and extends it to IAM federation across analytics and storage](../../news/2026/12/2026-12-07_aws-simplifies-trusted-identity-propagation-tip-and-extends-it-to-iam-federation.md) `2026-12-07`
+- [AWS Glue Data Catalog now supports automatic metadata ingestion, annotation, and semantic search for your datasets](../../news/2026/12/2026-12-07_aws-glue-data-catalog-now-supports-automatic-metadata-ingestion-annotation-and-s.md) `2026-12-07`
+- [AWS Glue 6.1 delivers up to 40% lower costs with built-in lineage, system tables, and improved Iceberg materialized views](../../news/2026/12/2026-12-07_aws-glue-61-delivers-up-to-40-lower-costs-with-built-in-lineage-system-tables-an.md) `2026-12-07`
+- [Reintroducing AWS Amplify for web apps that go live in under a minute](../../news/2026/12/2026-12-07_reintroducing-aws-amplify-for-web-apps-that-go-live-in-under-a-minute.md) `2026-12-07`
+- [Amazon Bedrock Gateway and smart routing are now available in gated preview](../../news/2026/12/2026-12-07_amazon-bedrock-gateway-and-smart-routing-are-now-available-in-gated-preview.md) `2026-12-07`
+- [AWS Context is now generally available](../../news/2026/12/2026-12-07_aws-context-is-now-generally-available.md) `2026-12-07`
+- [Amazon Redshift extension for DuckDB brings warehouse scale to local SQL](../../news/2026/12/2026-12-07_amazon-redshift-extension-for-duckdb-brings-warehouse-scale-to-local-sql.md) `2026-12-07`
+- [Amazon Redshift Serverless now lets you run SQL within seconds with no setup](../../news/2026/12/2026-12-07_amazon-redshift-serverless-now-lets-you-run-sql-within-seconds-with-no-setup.md) `2026-12-07`
+- [Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol & GPT-6 Luna from OpenAI are now available on Amazon Bedrock](../../news/2026/12/2026-12-07_daybreak-red-gpt-6-cyber-and-daybreak-blue-gpt-6-sol-gpt-6-luna-from-openai-are-.md) `2026-12-07`
+- [Aurora PostgreSQL now supports integration with Amazon S3 Tables (Preview)](../../news/2026/12/2026-12-07_aurora-postgresql-now-supports-integration-with-amazon-s3-tables-preview.md) `2026-12-07`
+- [AWS HealthOmics introduces custom S3 prefixes for run outputs](../../news/2026/12/2026-12-07_aws-healthomics-introduces-custom-s3-prefixes-for-run-outputs.md) `2026-12-07`
+- [AWS HealthOmics now supports up to 60K run parameters](../../news/2026/12/2026-12-07_aws-healthomics-now-supports-up-to-60k-run-parameters.md) `2026-12-07`
+- [AWS Quick introduces usage datasets for organization-wide observability](../../news/2026/12/2026-12-07_aws-quick-introduces-usage-datasets-for-organization-wide-observability.md) `2026-12-07`

@@ -5,11 +5,11 @@ parent: Services
 
 # DynamoDB — AWS 뉴스
 
-총 **1건** | 최근 업데이트: 2026-12-06
+총 **1건** | 최근 업데이트: 2026-12-07
 
 ---
 
 
 ## 2026
 
-- [AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity](../../news/2026/12/2026-12-06_aws-cloudformation-and-cdk-expand-aws-managed-proactive-controls-for-data-protec.md) `2026-12-06`
+- [AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity](../../news/2026/12/2026-12-07_aws-cloudformation-and-cdk-expand-aws-managed-proactive-controls-for-data-protec.md) `2026-12-07`

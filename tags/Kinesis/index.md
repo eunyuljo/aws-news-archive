@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [Amazon Kinesis Video Streams now supports VPC endpoints with AWS PrivateLink](../../news/2026/10/2026-10-13_amazon-kinesis-video-streams-now-supports-vpc-endpoints-with-aws-privatelink.md) `2026-10-13` [new-region] [security]
+- [AWS IoT Core now supports custom domain names for the AWS IoT credential provider](../../news/2026/12/2026-12-07_aws-iot-core-now-supports-custom-domain-names-for-the-aws-iot-credential-provide.md) `2026-12-07` [GA] [new-region] [security]
