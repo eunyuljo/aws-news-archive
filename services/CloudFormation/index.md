@@ -5,11 +5,11 @@ parent: Services
 
 # CloudFormation — AWS 뉴스
 
-총 **1건** | 최근 업데이트: 2026-12-07
+총 **1건** | 최근 업데이트: 2026-12-08
 
 ---
 
 
 ## 2026
 
-- [AWS Ops Agent integrates with Well-Architected optimization](../../news/2026/12/2026-12-07_aws-ops-agent-integrates-with-well-architected-optimization.md) `2026-12-07`
+- [AWS Ops Agent integrates with Well-Architected optimization](../../news/2026/12/2026-12-08_aws-ops-agent-integrates-with-well-architected-optimization.md) `2026-12-08`

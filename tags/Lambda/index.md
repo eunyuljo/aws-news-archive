@@ -8,5 +8,5 @@ nav_exclude: false
 
 총 2건
 
-- [Amazon S3 Files now supports mounting from agents outside your VPC](../../news/2026/12/2026-12-07_amazon-s3-files-now-supports-mounting-from-agents-outside-your-vpc.md) `2026-12-07` [new-region] [performance] [security]
-- [AWS CodeDeploy agent now supports macOS](../../news/2026/12/2026-12-07_aws-codedeploy-agent-now-supports-macos.md) `2026-12-07` [new-region]
+- [Amazon S3 Files now supports mounting from agents outside your VPC](../../news/2026/12/2026-12-08_amazon-s3-files-now-supports-mounting-from-agents-outside-your-vpc.md) `2026-12-08` [new-region] [performance] [security]
+- [AWS CodeDeploy agent now supports macOS](../../news/2026/12/2026-12-08_aws-codedeploy-agent-now-supports-macos.md) `2026-12-08` [new-region]

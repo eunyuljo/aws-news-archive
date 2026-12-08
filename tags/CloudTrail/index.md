@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [AWS Certificate Manager announces Essentials and Pro plans](../../news/2026/12/2026-12-07_aws-certificate-manager-announces-essentials-and-pro-plans.md) `2026-12-07` [new-region] [security]
+- [AWS Certificate Manager announces Essentials and Pro plans](../../news/2026/12/2026-12-08_aws-certificate-manager-announces-essentials-and-pro-plans.md) `2026-12-08` [new-region] [security]
