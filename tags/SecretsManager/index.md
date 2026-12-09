@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [AWS Secrets Manager now supports cross-account replication](../../news/2026/11/2026-11-18_aws-secrets-manager-now-supports-cross-account-replication.md) `2026-11-18` [new-region] [security]
+- [AWS Workload Credentials Provider now supports Region failover for AWS Secrets Manager](../../news/2026/12/2026-12-09_aws-workload-credentials-provider-now-supports-region-failover-for-aws-secrets-m.md) `2026-12-09` [new-region]

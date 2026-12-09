@@ -5,11 +5,11 @@ parent: Services
 
 # Redshift — AWS 뉴스
 
-총 **1건** | 최근 업데이트: 2026-11-19
+총 **1건** | 최근 업데이트: 2026-12-09
 
 ---
 
 
 ## 2026
 
-- [Amazon Redshift now supports multi-statement transactions, conflict resolution, and time travel for Apache Iceberg](../../news/2026/11/2026-11-19_amazon-redshift-now-supports-multi-statement-transactions-conflict-resolution-an.md) `2026-11-19`
+- [Amazon Redshift simplifies federated permissions setup across multiple warehouses](../../news/2026/12/2026-12-09_amazon-redshift-simplifies-federated-permissions-setup-across-multiple-warehouse.md) `2026-12-09`

@@ -6,7 +6,6 @@ nav_exclude: false
 
 # 태그: Lambda
 
-총 2건
+총 1건
 
-- [Amazon S3 Files now supports mounting from agents outside your VPC](../../news/2026/12/2026-12-08_amazon-s3-files-now-supports-mounting-from-agents-outside-your-vpc.md) `2026-12-08` [new-region] [performance] [security]
-- [AWS CodeDeploy agent now supports macOS](../../news/2026/12/2026-12-08_aws-codedeploy-agent-now-supports-macos.md) `2026-12-08` [new-region]
+- [AWS CodeDeploy agent now supports macOS](../../news/2026/12/2026-12-09_aws-codedeploy-agent-now-supports-macos.md) `2026-12-09` [new-region]

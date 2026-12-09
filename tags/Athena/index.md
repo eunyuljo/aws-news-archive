@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [Amazon Athena powered by DuckDB, now available in preview](../../news/2026/12/2026-12-08_amazon-athena-powered-by-duckdb-now-available-in-preview.md) `2026-12-08` [GA] [preview] [price-reduction] [new-region] [performance]
+- [Amazon Athena powered by DuckDB, now available in preview](../../news/2026/12/2026-12-09_amazon-athena-powered-by-duckdb-now-available-in-preview.md) `2026-12-09` [GA] [preview] [price-reduction] [new-region] [performance]
