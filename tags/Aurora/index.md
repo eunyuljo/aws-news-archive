@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [Amazon Aurora DSQL previews always-online upgrade to MVR 2026.1](../../news/2026/12/2026-12-09_amazon-aurora-dsql-previews-always-online-upgrade-to-mvr-20261.md) `2026-12-09` [preview] [new-region]
+- [Amazon Aurora DSQL previews always-online upgrade to MVR 2026.1](../../news/2026/12/2026-12-11_amazon-aurora-dsql-previews-always-online-upgrade-to-mvr-20261.md) `2026-12-11` [preview] [new-region]

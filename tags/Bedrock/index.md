@@ -8,10 +8,10 @@ nav_exclude: false
 
 총 7건
 
-- [Announcing AWS Assurance, an AI-powered compliance service for continuous monitoring and audit readiness](../../news/2026/12/2026-12-09_announcing-aws-assurance-an-ai-powered-compliance-service-for-continuous-monitor.md) `2026-12-09` [new-region] [security] [ai-ml]
-- [Amazon Bedrock AgentCore harness now supports Amazon Ergo](../../news/2026/12/2026-12-09_amazon-bedrock-agentcore-harness-now-supports-amazon-ergo.md) `2026-12-09` [price-reduction] [new-region] [ai-ml]
-- [AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers](../../news/2026/12/2026-12-09_aws-ai-factories-now-bring-anthropic-and-openai-models-to-customers-own-data-cen.md) `2026-12-09` [GA] [performance] [security] [ai-ml]
-- [GLM 5.4 by Z.ai is now generally available on Amazon Bedrock](../../news/2026/12/2026-12-09_glm-54-by-zai-is-now-generally-available-on-amazon-bedrock.md) `2026-12-09` [GA] [new-region] [performance] [security] [ai-ml]
-- [Claude Sonnet 5.5 on Amazon Bedrock cross-Region inference is now available in Japan](../../news/2026/12/2026-12-09_claude-sonnet-55-on-amazon-bedrock-cross-region-inference-is-now-available-in-ja.md) `2026-12-09` [GA] [new-region] [performance] [ai-ml]
-- [Web Search on Amazon Bedrock now available for OpenAI GPT models on the bedrock-runtime endpoint](../../news/2026/12/2026-12-09_web-search-on-amazon-bedrock-now-available-for-openai-gpt-models-on-the-bedrock-.md) `2026-12-09` [GA] [price-reduction] [new-region] [performance] [ai-ml]
-- [Introducing the new Amazon Bedrock console](../../news/2026/12/2026-12-09_introducing-the-new-amazon-bedrock-console.md) `2026-12-09` [GA] [new-region] [ai-ml]
+- [Announcing AWS Assurance, an AI-powered compliance service for continuous monitoring and audit readiness](../../news/2026/12/2026-12-11_announcing-aws-assurance-an-ai-powered-compliance-service-for-continuous-monitor.md) `2026-12-11` [new-region] [security] [ai-ml]
+- [Amazon Bedrock AgentCore harness now supports Amazon Ergo](../../news/2026/12/2026-12-11_amazon-bedrock-agentcore-harness-now-supports-amazon-ergo.md) `2026-12-11` [price-reduction] [new-region] [ai-ml]
+- [AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers](../../news/2026/12/2026-12-11_aws-ai-factories-now-bring-anthropic-and-openai-models-to-customers-own-data-cen.md) `2026-12-11` [GA] [performance] [security] [ai-ml]
+- [GLM 5.4 by Z.ai is now generally available on Amazon Bedrock](../../news/2026/12/2026-12-11_glm-54-by-zai-is-now-generally-available-on-amazon-bedrock.md) `2026-12-11` [GA] [new-region] [performance] [security] [ai-ml]
+- [Claude Sonnet 5.5 on Amazon Bedrock cross-Region inference is now available in Japan](../../news/2026/12/2026-12-11_claude-sonnet-55-on-amazon-bedrock-cross-region-inference-is-now-available-in-ja.md) `2026-12-11` [GA] [new-region] [performance] [ai-ml]
+- [Web Search on Amazon Bedrock now available for OpenAI GPT models on the bedrock-runtime endpoint](../../news/2026/12/2026-12-11_web-search-on-amazon-bedrock-now-available-for-openai-gpt-models-on-the-bedrock-.md) `2026-12-11` [GA] [price-reduction] [new-region] [performance] [ai-ml]
+- [Introducing the new Amazon Bedrock console](../../news/2026/12/2026-12-11_introducing-the-new-amazon-bedrock-console.md) `2026-12-11` [GA] [new-region] [ai-ml]

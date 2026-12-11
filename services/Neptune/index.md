@@ -5,11 +5,11 @@ parent: Services
 
 # Neptune — AWS 뉴스
 
-총 **1건** | 최근 업데이트: 2026-12-02
+총 **1건** | 최근 업데이트: 2026-12-11
 
 ---
 
 
 ## 2026
 
-- [Amazon Neptune introduces Neptune Graph Sessions, smaller graphs designed for agents that scale to zero and resume automatically](../../news/2026/12/2026-12-02_amazon-neptune-introduces-neptune-graph-sessions-smaller-graphs-designed-for-age.md) `2026-12-02`
+- [Amazon Neptune announces NeptuneMemory, open source persistent memory for AI agents](../../news/2026/12/2026-12-11_amazon-neptune-announces-neptunememory-open-source-persistent-memory-for-ai-agen.md) `2026-12-11`

@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [Amazon Neptune introduces Neptune Graph Sessions, smaller graphs designed for agents that scale to zero and resume automatically](../../news/2026/12/2026-12-02_amazon-neptune-introduces-neptune-graph-sessions-smaller-graphs-designed-for-age.md) `2026-12-02` [price-reduction] [ai-ml]
+- [Amazon Neptune announces NeptuneMemory, open source persistent memory for AI agents](../../news/2026/12/2026-12-11_amazon-neptune-announces-neptunememory-open-source-persistent-memory-for-ai-agen.md) `2026-12-11` [ai-ml]
