@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [Route 53 Resolver endpoints is now  available on Second Generation Outpost](../../news/2026/12/2026-12-11_route-53-resolver-endpoints-is-now-available-on-second-generation-outpost.md) `2026-12-11` [GA] [new-region]
+- [Route 53 Resolver endpoints is now  available on Second Generation Outpost](../../news/2026/12/2026-12-12_route-53-resolver-endpoints-is-now-available-on-second-generation-outpost.md) `2026-12-12` [GA] [new-region]

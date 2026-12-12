@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [Amazon Redshift simplifies federated permissions setup across multiple warehouses](../../news/2026/12/2026-12-11_amazon-redshift-simplifies-federated-permissions-setup-across-multiple-warehouse.md) `2026-12-11` [price-reduction] [new-region]
+- [Amazon Redshift simplifies federated permissions setup across multiple warehouses](../../news/2026/12/2026-12-12_amazon-redshift-simplifies-federated-permissions-setup-across-multiple-warehouse.md) `2026-12-12` [price-reduction] [new-region]
