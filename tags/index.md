@@ -13,7 +13,7 @@ has_children: true
 | [security](./security/index.md) | 43 |
 | [GA](./GA/index.md) | 42 |
 | [price-reduction](./price-reduction/index.md) | 33 |
-| [ai-ml](./ai-ml/index.md) | 32 |
+| [ai-ml](./ai-ml/index.md) | 31 |
 | [preview](./preview/index.md) | 31 |
 | [performance](./performance/index.md) | 26 |
 | [RDS](./RDS/index.md) | 14 |
@@ -22,9 +22,9 @@ has_children: true
 | [Bedrock](./Bedrock/index.md) | 8 |
 | [Config](./Config/index.md) | 8 |
 | [IAM](./IAM/index.md) | 8 |
-| [EKS](./EKS/index.md) | 6 |
+| [EC2](./EC2/index.md) | 5 |
+| [EKS](./EKS/index.md) | 5 |
 | [CloudWatch](./CloudWatch/index.md) | 4 |
-| [EC2](./EC2/index.md) | 4 |
 | [CloudFormation](./CloudFormation/index.md) | 3 |
 | [Connect](./Connect/index.md) | 2 |
 | [EBS](./EBS/index.md) | 2 |

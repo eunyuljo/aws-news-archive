@@ -5,12 +5,12 @@ parent: Services
 
 # SageMaker — AWS 뉴스
 
-총 **2건** | 최근 업데이트: 2026-12-12
+총 **2건** | 최근 업데이트: 2026-12-13
 
 ---
 
 
 ## 2026
 
-- [Amazon Ergo open weight foundation model is now available on Amazon Bedrock](../../news/2026/12/2026-12-12_amazon-ergo-open-weight-foundation-model-is-now-available-on-amazon-bedrock.md) `2026-12-12`
-- [AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture](../../news/2026/12/2026-12-12_aws-ops-agent-adds-expertise-for-networking-ai-finops-and-architecture.md) `2026-12-12`
+- [Amazon Ergo open weight foundation model is now available on Amazon Bedrock](../../news/2026/12/2026-12-13_amazon-ergo-open-weight-foundation-model-is-now-available-on-amazon-bedrock.md) `2026-12-13`
+- [AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture](../../news/2026/12/2026-12-13_aws-ops-agent-adds-expertise-for-networking-ai-finops-and-architecture.md) `2026-12-13`
