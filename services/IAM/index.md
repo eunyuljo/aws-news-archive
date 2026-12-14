@@ -5,18 +5,18 @@ parent: Services
 
 # IAM — AWS 뉴스
 
-총 **8건** | 최근 업데이트: 2026-12-13
+총 **8건** | 최근 업데이트: 2026-12-14
 
 ---
 
 
 ## 2026
 
-- [AWS Greenlight (Preview)](../../news/2026/12/2026-12-13_aws-greenlight-preview.md) `2026-12-13`
-- [AWS announces AI cost governance in AWS Billing and Cost Management](../../news/2026/12/2026-12-13_aws-announces-ai-cost-governance-in-aws-billing-and-cost-management.md) `2026-12-13`
-- [Service-affiliated operating mode is now generally available for AWS Private CA](../../news/2026/12/2026-12-13_service-affiliated-operating-mode-is-now-generally-available-for-aws-private-ca.md) `2026-12-13`
-- [Announcing database branching for Amazon Aurora PostgreSQL (Preview)](../../news/2026/12/2026-12-13_announcing-database-branching-for-amazon-aurora-postgresql-preview.md) `2026-12-13`
-- [AWS Ops Agent code change risk analysis is now generally available](../../news/2026/12/2026-12-13_aws-ops-agent-code-change-risk-analysis-is-now-generally-available.md) `2026-12-13`
-- [AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API](../../news/2026/12/2026-12-13_aws-security-token-service-aws-sts-now-supports-additional-controls-for-openid-c.md) `2026-12-13`
-- [AWS Organizations introduces one-time passcode verification for accepting account invitations](../../news/2026/12/2026-12-13_aws-organizations-introduces-one-time-passcode-verification-for-accepting-accoun.md) `2026-12-13`
-- [AWS IAM extends the no-cost unused access analyzer to all accounts that disable role manager](../../news/2026/12/2026-12-13_aws-iam-extends-the-no-cost-unused-access-analyzer-to-all-accounts-that-disable-.md) `2026-12-13`
+- [AWS Greenlight (Preview)](../../news/2026/12/2026-12-14_aws-greenlight-preview.md) `2026-12-14`
+- [AWS announces AI cost governance in AWS Billing and Cost Management](../../news/2026/12/2026-12-14_aws-announces-ai-cost-governance-in-aws-billing-and-cost-management.md) `2026-12-14`
+- [Service-affiliated operating mode is now generally available for AWS Private CA](../../news/2026/12/2026-12-14_service-affiliated-operating-mode-is-now-generally-available-for-aws-private-ca.md) `2026-12-14`
+- [Announcing database branching for Amazon Aurora PostgreSQL (Preview)](../../news/2026/12/2026-12-14_announcing-database-branching-for-amazon-aurora-postgresql-preview.md) `2026-12-14`
+- [AWS Ops Agent code change risk analysis is now generally available](../../news/2026/12/2026-12-14_aws-ops-agent-code-change-risk-analysis-is-now-generally-available.md) `2026-12-14`
+- [AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API](../../news/2026/12/2026-12-14_aws-security-token-service-aws-sts-now-supports-additional-controls-for-openid-c.md) `2026-12-14`
+- [AWS Organizations introduces one-time passcode verification for accepting account invitations](../../news/2026/12/2026-12-14_aws-organizations-introduces-one-time-passcode-verification-for-accepting-accoun.md) `2026-12-14`
+- [AWS IAM extends the no-cost unused access analyzer to all accounts that disable role manager](../../news/2026/12/2026-12-14_aws-iam-extends-the-no-cost-unused-access-analyzer-to-all-accounts-that-disable-.md) `2026-12-14`

@@ -5,12 +5,12 @@ parent: Services
 
 # Lambda — AWS 뉴스
 
-총 **2건** | 최근 업데이트: 2026-12-13
+총 **2건** | 최근 업데이트: 2026-12-14
 
 ---
 
 
 ## 2026
 
-- [AWS CodeDeploy agent now supports macOS](../../news/2026/12/2026-12-13_aws-codedeploy-agent-now-supports-macos.md) `2026-12-13`
-- [Amazon SES introduces Autonomous Replies to enable AI-powered email conversations](../../news/2026/12/2026-12-13_amazon-ses-introduces-autonomous-replies-to-enable-ai-powered-email-conversation.md) `2026-12-13`
+- [AWS CodeDeploy agent now supports macOS](../../news/2026/12/2026-12-14_aws-codedeploy-agent-now-supports-macos.md) `2026-12-14`
+- [Amazon SES introduces Autonomous Replies to enable AI-powered email conversations](../../news/2026/12/2026-12-14_amazon-ses-introduces-autonomous-replies-to-enable-ai-powered-email-conversation.md) `2026-12-14`

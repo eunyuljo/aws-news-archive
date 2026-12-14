@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [Amazon Neptune announces NeptuneMemory, open source persistent memory for AI agents](../../news/2026/12/2026-12-13_amazon-neptune-announces-neptunememory-open-source-persistent-memory-for-ai-agen.md) `2026-12-13` [ai-ml]
+- [Amazon Neptune announces NeptuneMemory, open source persistent memory for AI agents](../../news/2026/12/2026-12-14_amazon-neptune-announces-neptunememory-open-source-persistent-memory-for-ai-agen.md) `2026-12-14` [ai-ml]
