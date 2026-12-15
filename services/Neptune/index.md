@@ -5,11 +5,11 @@ parent: Services
 
 # Neptune — AWS 뉴스
 
-총 **1건** | 최근 업데이트: 2026-12-14
+총 **1건** | 최근 업데이트: 2026-12-15
 
 ---
 
 
 ## 2026
 
-- [Amazon Neptune announces NeptuneMemory, open source persistent memory for AI agents](../../news/2026/12/2026-12-14_amazon-neptune-announces-neptunememory-open-source-persistent-memory-for-ai-agen.md) `2026-12-14`
+- [Amazon Neptune announces NeptuneMemory, open source persistent memory for AI agents](../../news/2026/12/2026-12-15_amazon-neptune-announces-neptunememory-open-source-persistent-memory-for-ai-agen.md) `2026-12-15`

@@ -8,5 +8,5 @@ nav_exclude: false
 
 총 2건
 
-- [Amazon Ergo open weight foundation model is now available on Amazon Bedrock](../../news/2026/12/2026-12-14_amazon-ergo-open-weight-foundation-model-is-now-available-on-amazon-bedrock.md) `2026-12-14` [GA] [price-reduction] [new-region] [security] [ai-ml]
-- [AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture](../../news/2026/12/2026-12-14_aws-ops-agent-adds-expertise-for-networking-ai-finops-and-architecture.md) `2026-12-14` [preview] [price-reduction] [new-region] [ai-ml]
+- [Amazon Ergo open weight foundation model is now available on Amazon Bedrock](../../news/2026/12/2026-12-15_amazon-ergo-open-weight-foundation-model-is-now-available-on-amazon-bedrock.md) `2026-12-15` [GA] [price-reduction] [new-region] [security] [ai-ml]
+- [AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture](../../news/2026/12/2026-12-15_aws-ops-agent-adds-expertise-for-networking-ai-finops-and-architecture.md) `2026-12-15` [preview] [price-reduction] [new-region] [ai-ml]

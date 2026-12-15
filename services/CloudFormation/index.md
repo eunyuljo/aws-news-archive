@@ -5,13 +5,13 @@ parent: Services
 
 # CloudFormation — AWS 뉴스
 
-총 **3건** | 최근 업데이트: 2026-12-14
+총 **3건** | 최근 업데이트: 2026-12-15
 
 ---
 
 
 ## 2026
 
-- [AWS Ops Agent integrates with Well-Architected optimization](../../news/2026/12/2026-12-14_aws-ops-agent-integrates-with-well-architected-optimization.md) `2026-12-14`
-- [AWS CloudFormation now supports organization-wide private type sharing](../../news/2026/12/2026-12-14_aws-cloudformation-now-supports-organization-wide-private-type-sharing.md) `2026-12-14`
-- [Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams](../../news/2026/12/2026-12-14_amazon-aurora-dsql-now-supports-aws-cloudformation-for-cdc-streams.md) `2026-12-14`
+- [AWS Ops Agent integrates with Well-Architected optimization](../../news/2026/12/2026-12-15_aws-ops-agent-integrates-with-well-architected-optimization.md) `2026-12-15`
+- [AWS CloudFormation now supports organization-wide private type sharing](../../news/2026/12/2026-12-15_aws-cloudformation-now-supports-organization-wide-private-type-sharing.md) `2026-12-15`
+- [Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams](../../news/2026/12/2026-12-15_amazon-aurora-dsql-now-supports-aws-cloudformation-for-cdc-streams.md) `2026-12-15`

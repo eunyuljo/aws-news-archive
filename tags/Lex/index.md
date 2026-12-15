@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [AWS HealthOmics now supports flexible accelerator selection](../../news/2026/12/2026-12-14_aws-healthomics-now-supports-flexible-accelerator-selection.md) `2026-12-14` [price-reduction] [new-region] [performance]
+- [AWS HealthOmics now supports flexible accelerator selection](../../news/2026/12/2026-12-15_aws-healthomics-now-supports-flexible-accelerator-selection.md) `2026-12-15` [price-reduction] [new-region] [performance]

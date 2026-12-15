@@ -8,7 +8,7 @@ nav_exclude: false
 
 총 4건
 
-- [Amazon Bedrock AgentCore now brings third-party guardrails to AgentCore policy](../../news/2026/12/2026-12-14_amazon-bedrock-agentcore-now-brings-third-party-guardrails-to-agentcore-policy.md) `2026-12-14` [new-region] [performance] [security] [ai-ml]
-- [Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations](../../news/2026/12/2026-12-14_amazon-bedrock-agentcore-adds-cost-visibility-for-every-agent-and-fleet-plus-low.md) `2026-12-14` [preview] [price-reduction] [new-region] [ai-ml]
-- [Claude Managed Agents for Amazon Bedrock is now available in preview](../../news/2026/12/2026-12-14_claude-managed-agents-for-amazon-bedrock-is-now-available-in-preview.md) `2026-12-14` [GA] [preview] [new-region] [security]
-- [AWS Ops Agent for FinOps (Preview. Formerly known as AWS FinOps Agent) now works across your AWS Organization](../../news/2026/12/2026-12-14_aws-ops-agent-for-finops-preview-formerly-known-as-aws-finops-agent-now-works-ac.md) `2026-12-14` [preview] [price-reduction]
+- [Amazon Bedrock AgentCore now brings third-party guardrails to AgentCore policy](../../news/2026/12/2026-12-15_amazon-bedrock-agentcore-now-brings-third-party-guardrails-to-agentcore-policy.md) `2026-12-15` [new-region] [performance] [security] [ai-ml]
+- [Claude Managed Agents for Amazon Bedrock is now available in preview](../../news/2026/12/2026-12-15_claude-managed-agents-for-amazon-bedrock-is-now-available-in-preview.md) `2026-12-15` [GA] [preview] [new-region] [security]
+- [Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations](../../news/2026/12/2026-12-15_amazon-bedrock-agentcore-adds-cost-visibility-for-every-agent-and-fleet-plus-low.md) `2026-12-15` [preview] [price-reduction] [new-region] [ai-ml]
+- [AWS Ops Agent for FinOps (Preview. Formerly known as AWS FinOps Agent) now works across your AWS Organization](../../news/2026/12/2026-12-15_aws-ops-agent-for-finops-preview-formerly-known-as-aws-finops-agent-now-works-ac.md) `2026-12-15` [preview] [price-reduction]

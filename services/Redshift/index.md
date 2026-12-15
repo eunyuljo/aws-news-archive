@@ -5,11 +5,11 @@ parent: Services
 
 # Redshift — AWS 뉴스
 
-총 **1건** | 최근 업데이트: 2026-12-14
+총 **1건** | 최근 업데이트: 2026-12-15
 
 ---
 
 
 ## 2026
 
-- [Amazon Redshift simplifies federated permissions setup across multiple warehouses](../../news/2026/12/2026-12-14_amazon-redshift-simplifies-federated-permissions-setup-across-multiple-warehouse.md) `2026-12-14`
+- [Amazon Redshift simplifies federated permissions setup across multiple warehouses](../../news/2026/12/2026-12-15_amazon-redshift-simplifies-federated-permissions-setup-across-multiple-warehouse.md) `2026-12-15`
