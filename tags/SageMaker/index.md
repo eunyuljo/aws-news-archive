@@ -6,7 +6,6 @@ nav_exclude: false
 
 # 태그: SageMaker
 
-총 2건
+총 1건
 
-- [Amazon Ergo open weight foundation model is now available on Amazon Bedrock](../../news/2026/12/2026-12-15_amazon-ergo-open-weight-foundation-model-is-now-available-on-amazon-bedrock.md) `2026-12-15` [GA] [price-reduction] [new-region] [security] [ai-ml]
-- [AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture](../../news/2026/12/2026-12-15_aws-ops-agent-adds-expertise-for-networking-ai-finops-and-architecture.md) `2026-12-15` [preview] [price-reduction] [new-region] [ai-ml]
+- [AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture](../../news/2026/12/2026-12-16_aws-ops-agent-adds-expertise-for-networking-ai-finops-and-architecture.md) `2026-12-16` [preview] [price-reduction] [new-region] [ai-ml]

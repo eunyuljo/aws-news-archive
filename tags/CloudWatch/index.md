@@ -6,9 +6,7 @@ nav_exclude: false
 
 # 태그: CloudWatch
 
-총 4건
+총 2건
 
-- [Amazon Bedrock AgentCore now brings third-party guardrails to AgentCore policy](../../news/2026/12/2026-12-15_amazon-bedrock-agentcore-now-brings-third-party-guardrails-to-agentcore-policy.md) `2026-12-15` [new-region] [performance] [security] [ai-ml]
-- [Claude Managed Agents for Amazon Bedrock is now available in preview](../../news/2026/12/2026-12-15_claude-managed-agents-for-amazon-bedrock-is-now-available-in-preview.md) `2026-12-15` [GA] [preview] [new-region] [security]
-- [Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations](../../news/2026/12/2026-12-15_amazon-bedrock-agentcore-adds-cost-visibility-for-every-agent-and-fleet-plus-low.md) `2026-12-15` [preview] [price-reduction] [new-region] [ai-ml]
-- [AWS Ops Agent for FinOps (Preview. Formerly known as AWS FinOps Agent) now works across your AWS Organization](../../news/2026/12/2026-12-15_aws-ops-agent-for-finops-preview-formerly-known-as-aws-finops-agent-now-works-ac.md) `2026-12-15` [preview] [price-reduction]
+- [AWS Ops Agent for FinOps (Preview. Formerly known as AWS FinOps Agent) now works across your AWS Organization](../../news/2026/12/2026-12-16_aws-ops-agent-for-finops-preview-formerly-known-as-aws-finops-agent-now-works-ac.md) `2026-12-16` [preview] [price-reduction]
+- [Amazon FSx for Lustre improves observability of automatic export and import with new Amazon CloudWatch metrics](../../news/2026/12/2026-12-16_amazon-fsx-for-lustre-improves-observability-of-automatic-export-and-import-with.md) `2026-12-16` [price-reduction] [new-region] [performance]

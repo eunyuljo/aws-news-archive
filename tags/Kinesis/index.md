@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [AWS IoT Core now supports custom domain names for the AWS IoT credential provider](../../news/2026/12/2026-12-15_aws-iot-core-now-supports-custom-domain-names-for-the-aws-iot-credential-provide.md) `2026-12-15` [GA] [new-region] [security]
+- [AWS IoT Core now supports custom domain names for the AWS IoT credential provider](../../news/2026/12/2026-12-16_aws-iot-core-now-supports-custom-domain-names-for-the-aws-iot-credential-provide.md) `2026-12-16` [GA] [new-region] [security]
