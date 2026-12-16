@@ -6,9 +6,8 @@ nav_exclude: false
 
 # 태그: performance
 
-총 23건
+총 24건
 
-- [Simplify your network operations with AWS Ops Agent for networking, now available in preview](../../news/2026/12/2026-12-16_simplify-your-network-operations-with-aws-ops-agent-for-networking-now-available.md) `2026-12-16` [GA] [preview] [new-region] [performance] [security]
 - [AWS Ops Agent code change risk analysis is now generally available](../../news/2026/12/2026-12-16_aws-ops-agent-code-change-risk-analysis-is-now-generally-available.md) `2026-12-16` [GA] [preview] [price-reduction] [new-region] [performance] [security]
 - [GLM 5.4 by Z.ai is now generally available on Amazon Bedrock](../../news/2026/12/2026-12-16_glm-54-by-zai-is-now-generally-available-on-amazon-bedrock.md) `2026-12-16` [GA] [new-region] [performance] [security] [ai-ml]
 - [Amazon EC2 High Memory U7i instances now available in AWS Asia Pacific (New Zealand) region](../../news/2026/12/2026-12-16_amazon-ec2-high-memory-u7i-instances-now-available-in-aws-asia-pacific-new-zeala.md) `2026-12-16` [GA] [new-region] [performance]
@@ -31,3 +30,5 @@ nav_exclude: false
 - [Amazon Bedrock now supports Claude Haiku 5.5 through India geographic cross-Region inference](../../news/2026/12/2026-12-16_amazon-bedrock-now-supports-claude-haiku-55-through-india-geographic-cross-regio.md) `2026-12-16` [price-reduction] [new-region] [performance] [ai-ml]
 - [Amazon FSx for Lustre improves observability of automatic export and import with new Amazon CloudWatch metrics](../../news/2026/12/2026-12-16_amazon-fsx-for-lustre-improves-observability-of-automatic-export-and-import-with.md) `2026-12-16` [price-reduction] [new-region] [performance]
 - [Amazon Connect Customer now supports automated evaluations in two new AWS Regions](../../news/2026/12/2026-12-16_amazon-connect-customer-now-supports-automated-evaluations-in-two-new-aws-region.md) `2026-12-16` [GA] [new-region] [performance] [ai-ml]
+- [Amazon DynamoDB caching is now available in the AWS European Sovereign Cloud](../../news/2026/12/2026-12-16_amazon-dynamodb-caching-is-now-available-in-the-aws-european-sovereign-cloud.md) `2026-12-16` [GA] [price-reduction] [new-region] [performance] [security]
+- [Amazon EC2 M8a instances now available in the Europe (Stockholm) Region](../../news/2026/12/2026-12-16_amazon-ec2-m8a-instances-now-available-in-the-europe-stockholm-region.md) `2026-12-16` [GA] [price-reduction] [new-region] [performance]

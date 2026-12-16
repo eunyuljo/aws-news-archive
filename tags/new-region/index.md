@@ -6,12 +6,8 @@ nav_exclude: false
 
 # 태그: new-region
 
-총 88건
+총 89건
 
-- [AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture](../../news/2026/12/2026-12-16_aws-ops-agent-adds-expertise-for-networking-ai-finops-and-architecture.md) `2026-12-16` [preview] [price-reduction] [new-region] [ai-ml]
-- [Announcing database cluster groups for Amazon Aurora MySQL (Preview)](../../news/2026/12/2026-12-16_announcing-database-cluster-groups-for-amazon-aurora-mysql-preview.md) `2026-12-16` [preview] [price-reduction] [new-region]
-- [Simplify your network operations with AWS Ops Agent for networking, now available in preview](../../news/2026/12/2026-12-16_simplify-your-network-operations-with-aws-ops-agent-for-networking-now-available.md) `2026-12-16` [GA] [preview] [new-region] [performance] [security]
-- [Announcing database branching for Amazon Aurora PostgreSQL (Preview)](../../news/2026/12/2026-12-16_announcing-database-branching-for-amazon-aurora-postgresql-preview.md) `2026-12-16` [preview] [new-region] [security] [ai-ml]
 - [AWS Ops Agent code change risk analysis is now generally available](../../news/2026/12/2026-12-16_aws-ops-agent-code-change-risk-analysis-is-now-generally-available.md) `2026-12-16` [GA] [preview] [price-reduction] [new-region] [performance] [security]
 - [AWS Cloud WAN now supports Policy Dry Run](../../news/2026/12/2026-12-16_aws-cloud-wan-now-supports-policy-dry-run.md) `2026-12-16` [preview] [new-region]
 - [GLM 5.4 by Z.ai is now generally available on Amazon Bedrock](../../news/2026/12/2026-12-16_glm-54-by-zai-is-now-generally-available-on-amazon-bedrock.md) `2026-12-16` [GA] [new-region] [performance] [security] [ai-ml]
@@ -72,8 +68,8 @@ nav_exclude: false
 - [Amazon S3 Express One Zone is now available in 6 additional AWS Regions](../../news/2026/12/2026-12-16_amazon-s3-express-one-zone-is-now-available-in-6-additional-aws-regions.md) `2026-12-16` [GA] [price-reduction] [new-region] [performance] [ai-ml]
 - [AWS Quick expands Generate Analysis to edit existing analyses with natural language](../../news/2026/12/2026-12-16_aws-quick-expands-generate-analysis-to-edit-existing-analyses-with-natural-langu.md) `2026-12-16` [new-region]
 - [AWS Network Firewall adds logical operators for container attribute filters](../../news/2026/12/2026-12-16_aws-network-firewall-adds-logical-operators-for-container-attribute-filters.md) `2026-12-16` [new-region]
-- [The AWS assistant now provides general guidance to AWS Management Console users without IAM permissions](../../news/2026/12/2026-12-16_the-aws-assistant-now-provides-general-guidance-to-aws-management-console-users-.md) `2026-12-16` [price-reduction] [new-region] [security]
 - [Amazon Bedrock adds Claude Sonnet 5.5 and Claude Haiku 5.5 in-region support in the UK (London)](../../news/2026/12/2026-12-16_amazon-bedrock-adds-claude-sonnet-55-and-claude-haiku-55-in-region-support-in-th.md) `2026-12-16` [GA] [price-reduction] [new-region] [ai-ml]
+- [The AWS assistant now provides general guidance to AWS Management Console users without IAM permissions](../../news/2026/12/2026-12-16_the-aws-assistant-now-provides-general-guidance-to-aws-management-console-users-.md) `2026-12-16` [price-reduction] [new-region] [security]
 - [Amazon MSK Express brokers, including data delivery to streaming tables for Apache Iceberg, are now available in the AWS European Sovereign Cloud (Germany) region](../../news/2026/12/2026-12-16_amazon-msk-express-brokers-including-data-delivery-to-streaming-tables-for-apach.md) `2026-12-16` [GA] [price-reduction] [new-region] [performance]
 - [AWS CodeBuild now supports Lambda MicroVM compute](../../news/2026/12/2026-12-16_aws-codebuild-now-supports-lambda-microvm-compute.md) `2026-12-16` [GA] [new-region]
 - [Amazon DynamoDB global tables with multi-Region strong consistency now support converting single-Region tables with data](../../news/2026/12/2026-12-16_amazon-dynamodb-global-tables-with-multi-region-strong-consistency-now-support-c.md) `2026-12-16` [new-region] [performance]
@@ -86,13 +82,18 @@ nav_exclude: false
 - [Amazon VPC Flow Logs adds support for AWS Transit Gateway NAT, routing policy, and firewall context](../../news/2026/12/2026-12-16_amazon-vpc-flow-logs-adds-support-for-aws-transit-gateway-nat-routing-policy-and.md) `2026-12-16` [new-region] [performance] [security]
 - [Amazon OpenSearch Service multi-region failover expands to the AWS GovCloud (US) Regions](../../news/2026/12/2026-12-16_amazon-opensearch-service-multi-region-failover-expands-to-the-aws-govcloud-us-r.md) `2026-12-16` [GA] [new-region]
 - [Amazon Bedrock now supports Claude Haiku 5.5 through India geographic cross-Region inference](../../news/2026/12/2026-12-16_amazon-bedrock-now-supports-claude-haiku-55-through-india-geographic-cross-regio.md) `2026-12-16` [price-reduction] [new-region] [performance] [ai-ml]
-- [Amazon FSx for Lustre improves observability of automatic export and import with new Amazon CloudWatch metrics](../../news/2026/12/2026-12-16_amazon-fsx-for-lustre-improves-observability-of-automatic-export-and-import-with.md) `2026-12-16` [price-reduction] [new-region] [performance]
 - [Amazon SES Mail Manager now logs SMTP relay rejections](../../news/2026/12/2026-12-16_amazon-ses-mail-manager-now-logs-smtp-relay-rejections.md) `2026-12-16` [new-region]
+- [Amazon FSx for Lustre improves observability of automatic export and import with new Amazon CloudWatch metrics](../../news/2026/12/2026-12-16_amazon-fsx-for-lustre-improves-observability-of-automatic-export-and-import-with.md) `2026-12-16` [price-reduction] [new-region] [performance]
 - [AWS Cost Categories now supports Amazon Bedrock product attributes](../../news/2026/12/2026-12-16_aws-cost-categories-now-supports-amazon-bedrock-product-attributes.md) `2026-12-16` [GA] [price-reduction] [new-region] [ai-ml]
 - [AWS Deadline Cloud now supports multi-region fleets](../../news/2026/12/2026-12-16_aws-deadline-cloud-now-supports-multi-region-fleets.md) `2026-12-16` [new-region]
 - [AWS Direct Connect announces new location near Santiago, Chile](../../news/2026/12/2026-12-16_aws-direct-connect-announces-new-location-near-santiago-chile.md) `2026-12-16` [new-region] [security]
 - [Amazon Connect Customer now supports automated evaluations in two new AWS Regions](../../news/2026/12/2026-12-16_amazon-connect-customer-now-supports-automated-evaluations-in-two-new-aws-region.md) `2026-12-16` [GA] [new-region] [performance] [ai-ml]
+- [AWS Quick extends trusted identity propagation to IAM-federated users](../../news/2026/12/2026-12-16_aws-quick-extends-trusted-identity-propagation-to-iam-federated-users.md) `2026-12-16` [new-region] [security] [ai-ml]
 - [Amazon Connect Customer now provides an event stream for agent time-off events](../../news/2026/12/2026-12-16_amazon-connect-customer-now-provides-an-event-stream-for-agent-time-off-events.md) `2026-12-16` [new-region]
 - [Amazon Connect Customer now provides APIs to manage agent time-off requests and balances](../../news/2026/12/2026-12-16_amazon-connect-customer-now-provides-apis-to-manage-agent-time-off-requests-and-.md) `2026-12-16` [new-region]
 - [AWS Private CA now supports synchronous issuance and higher request rates](../../news/2026/12/2026-12-16_aws-private-ca-now-supports-synchronous-issuance-and-higher-request-rates.md) `2026-12-16` [new-region]
 - [AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets](../../news/2026/12/2026-12-16_aws-healthomics-private-workflows-now-support-requester-pays-for-amazon-s3-bucke.md) `2026-12-16` [GA] [new-region]
+- [Amazon DynamoDB caching is now available in the AWS European Sovereign Cloud](../../news/2026/12/2026-12-16_amazon-dynamodb-caching-is-now-available-in-the-aws-european-sovereign-cloud.md) `2026-12-16` [GA] [price-reduction] [new-region] [performance] [security]
+- [AWS Security Hub now includes core capabilities at no additional charge](../../news/2026/12/2026-12-16_aws-security-hub-now-includes-core-capabilities-at-no-additional-charge.md) `2026-12-16` [new-region] [security] [ai-ml]
+- [Amazon Connect Customer makes it easier to authenticate data requests in agentic CX designer](../../news/2026/12/2026-12-16_amazon-connect-customer-makes-it-easier-to-authenticate-data-requests-in-agentic.md) `2026-12-16` [GA] [new-region] [ai-ml]
+- [Amazon EC2 M8a instances now available in the Europe (Stockholm) Region](../../news/2026/12/2026-12-16_amazon-ec2-m8a-instances-now-available-in-the-europe-stockholm-region.md) `2026-12-16` [GA] [price-reduction] [new-region] [performance]

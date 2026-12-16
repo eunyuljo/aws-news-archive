@@ -6,9 +6,8 @@ nav_exclude: false
 
 # 태그: GA
 
-총 41건
+총 43건
 
-- [Simplify your network operations with AWS Ops Agent for networking, now available in preview](../../news/2026/12/2026-12-16_simplify-your-network-operations-with-aws-ops-agent-for-networking-now-available.md) `2026-12-16` [GA] [preview] [new-region] [performance] [security]
 - [AWS Ops Agent code change risk analysis is now generally available](../../news/2026/12/2026-12-16_aws-ops-agent-code-change-risk-analysis-is-now-generally-available.md) `2026-12-16` [GA] [preview] [price-reduction] [new-region] [performance] [security]
 - [GLM 5.4 by Z.ai is now generally available on Amazon Bedrock](../../news/2026/12/2026-12-16_glm-54-by-zai-is-now-generally-available-on-amazon-bedrock.md) `2026-12-16` [GA] [new-region] [performance] [security] [ai-ml]
 - [AWS Interconnect - last mile is now generally available with Megaport](../../news/2026/12/2026-12-16_aws-interconnect-last-mile-is-now-generally-available-with-megaport.md) `2026-12-16` [GA] [preview]
@@ -49,3 +48,6 @@ nav_exclude: false
 - [AWS Cost Categories now supports Amazon Bedrock product attributes](../../news/2026/12/2026-12-16_aws-cost-categories-now-supports-amazon-bedrock-product-attributes.md) `2026-12-16` [GA] [price-reduction] [new-region] [ai-ml]
 - [Amazon Connect Customer now supports automated evaluations in two new AWS Regions](../../news/2026/12/2026-12-16_amazon-connect-customer-now-supports-automated-evaluations-in-two-new-aws-region.md) `2026-12-16` [GA] [new-region] [performance] [ai-ml]
 - [AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets](../../news/2026/12/2026-12-16_aws-healthomics-private-workflows-now-support-requester-pays-for-amazon-s3-bucke.md) `2026-12-16` [GA] [new-region]
+- [Amazon DynamoDB caching is now available in the AWS European Sovereign Cloud](../../news/2026/12/2026-12-16_amazon-dynamodb-caching-is-now-available-in-the-aws-european-sovereign-cloud.md) `2026-12-16` [GA] [price-reduction] [new-region] [performance] [security]
+- [Amazon Connect Customer makes it easier to authenticate data requests in agentic CX designer](../../news/2026/12/2026-12-16_amazon-connect-customer-makes-it-easier-to-authenticate-data-requests-in-agentic.md) `2026-12-16` [GA] [new-region] [ai-ml]
+- [Amazon EC2 M8a instances now available in the Europe (Stockholm) Region](../../news/2026/12/2026-12-16_amazon-ec2-m8a-instances-now-available-in-the-europe-stockholm-region.md) `2026-12-16` [GA] [price-reduction] [new-region] [performance]

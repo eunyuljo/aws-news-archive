@@ -6,14 +6,12 @@ nav_exclude: false
 
 # 태그: ai-ml
 
-총 21건
+총 22건
 
-- [AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture](../../news/2026/12/2026-12-16_aws-ops-agent-adds-expertise-for-networking-ai-finops-and-architecture.md) `2026-12-16` [preview] [price-reduction] [new-region] [ai-ml]
-- [Announcing database branching for Amazon Aurora PostgreSQL (Preview)](../../news/2026/12/2026-12-16_announcing-database-branching-for-amazon-aurora-postgresql-preview.md) `2026-12-16` [preview] [new-region] [security] [ai-ml]
 - [GLM 5.4 by Z.ai is now generally available on Amazon Bedrock](../../news/2026/12/2026-12-16_glm-54-by-zai-is-now-generally-available-on-amazon-bedrock.md) `2026-12-16` [GA] [new-region] [performance] [security] [ai-ml]
 - [Claude Sonnet 5.5 on Amazon Bedrock cross-Region inference is now available in Japan](../../news/2026/12/2026-12-16_claude-sonnet-55-on-amazon-bedrock-cross-region-inference-is-now-available-in-ja.md) `2026-12-16` [GA] [new-region] [performance] [ai-ml]
-- [Amazon Connect Customer provides real-time conversational analytics for end-customer self-service experiences](../../news/2026/12/2026-12-16_amazon-connect-customer-provides-real-time-conversational-analytics-for-end-cust.md) `2026-12-16` [new-region] [ai-ml]
 - [AWS Free Tier adds new ways to earn credits with AWS Amplify and Amazon DynamoDB](../../news/2026/12/2026-12-16_aws-free-tier-adds-new-ways-to-earn-credits-with-aws-amplify-and-amazon-dynamodb.md) `2026-12-16` [GA] [ai-ml]
+- [Amazon Connect Customer provides real-time conversational analytics for end-customer self-service experiences](../../news/2026/12/2026-12-16_amazon-connect-customer-provides-real-time-conversational-analytics-for-end-cust.md) `2026-12-16` [new-region] [ai-ml]
 - [Amazon Connect Customer now supports multilingual conversational analytics](../../news/2026/12/2026-12-16_amazon-connect-customer-now-supports-multilingual-conversational-analytics.md) `2026-12-16` [new-region] [ai-ml]
 - [Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud](../../news/2026/12/2026-12-16_durability-for-amazon-elasticache-for-valkey-is-now-available-in-the-aws-europea.md) `2026-12-16` [GA] [price-reduction] [new-region] [performance] [ai-ml]
 - [Web Search on Amazon Bedrock now available for OpenAI GPT models on the bedrock-runtime endpoint](../../news/2026/12/2026-12-16_web-search-on-amazon-bedrock-now-available-for-openai-gpt-models-on-the-bedrock-.md) `2026-12-16` [GA] [price-reduction] [new-region] [performance] [ai-ml]
@@ -29,3 +27,6 @@ nav_exclude: false
 - [Amazon Bedrock now supports Claude Haiku 5.5 through India geographic cross-Region inference](../../news/2026/12/2026-12-16_amazon-bedrock-now-supports-claude-haiku-55-through-india-geographic-cross-regio.md) `2026-12-16` [price-reduction] [new-region] [performance] [ai-ml]
 - [AWS Cost Categories now supports Amazon Bedrock product attributes](../../news/2026/12/2026-12-16_aws-cost-categories-now-supports-amazon-bedrock-product-attributes.md) `2026-12-16` [GA] [price-reduction] [new-region] [ai-ml]
 - [Amazon Connect Customer now supports automated evaluations in two new AWS Regions](../../news/2026/12/2026-12-16_amazon-connect-customer-now-supports-automated-evaluations-in-two-new-aws-region.md) `2026-12-16` [GA] [new-region] [performance] [ai-ml]
+- [AWS Quick extends trusted identity propagation to IAM-federated users](../../news/2026/12/2026-12-16_aws-quick-extends-trusted-identity-propagation-to-iam-federated-users.md) `2026-12-16` [new-region] [security] [ai-ml]
+- [AWS Security Hub now includes core capabilities at no additional charge](../../news/2026/12/2026-12-16_aws-security-hub-now-includes-core-capabilities-at-no-additional-charge.md) `2026-12-16` [new-region] [security] [ai-ml]
+- [Amazon Connect Customer makes it easier to authenticate data requests in agentic CX designer](../../news/2026/12/2026-12-16_amazon-connect-customer-makes-it-easier-to-authenticate-data-requests-in-agentic.md) `2026-12-16` [GA] [new-region] [ai-ml]

@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [AWS Continuum for code vulnerabilities is now generally available](../../news/2026/11/2026-11-04_aws-continuum-for-code-vulnerabilities-is-now-generally-available.md) `2026-11-04` [GA] [new-region] [performance] [security] [ai-ml]
+- [AWS Security Hub now includes core capabilities at no additional charge](../../news/2026/12/2026-12-16_aws-security-hub-now-includes-core-capabilities-at-no-additional-charge.md) `2026-12-16` [new-region] [security] [ai-ml]

@@ -6,10 +6,8 @@ nav_exclude: false
 
 # 태그: security
 
-총 30건
+총 31건
 
-- [Simplify your network operations with AWS Ops Agent for networking, now available in preview](../../news/2026/12/2026-12-16_simplify-your-network-operations-with-aws-ops-agent-for-networking-now-available.md) `2026-12-16` [GA] [preview] [new-region] [performance] [security]
-- [Announcing database branching for Amazon Aurora PostgreSQL (Preview)](../../news/2026/12/2026-12-16_announcing-database-branching-for-amazon-aurora-postgresql-preview.md) `2026-12-16` [preview] [new-region] [security] [ai-ml]
 - [AWS Ops Agent code change risk analysis is now generally available](../../news/2026/12/2026-12-16_aws-ops-agent-code-change-risk-analysis-is-now-generally-available.md) `2026-12-16` [GA] [preview] [price-reduction] [new-region] [performance] [security]
 - [GLM 5.4 by Z.ai is now generally available on Amazon Bedrock](../../news/2026/12/2026-12-16_glm-54-by-zai-is-now-generally-available-on-amazon-bedrock.md) `2026-12-16` [GA] [new-region] [performance] [security] [ai-ml]
 - [AWS IoT Core now supports custom domain names for the AWS IoT credential provider](../../news/2026/12/2026-12-16_aws-iot-core-now-supports-custom-domain-names-for-the-aws-iot-credential-provide.md) `2026-12-16` [GA] [new-region] [security]
@@ -38,3 +36,6 @@ nav_exclude: false
 - [Amazon VPC Flow Logs adds support for AWS Transit Gateway NAT, routing policy, and firewall context](../../news/2026/12/2026-12-16_amazon-vpc-flow-logs-adds-support-for-aws-transit-gateway-nat-routing-policy-and.md) `2026-12-16` [new-region] [performance] [security]
 - [AWS Marketplace now supports seller tax management in AWS Partner Central](../../news/2026/12/2026-12-16_aws-marketplace-now-supports-seller-tax-management-in-aws-partner-central.md) `2026-12-16` [GA] [security]
 - [AWS Direct Connect announces new location near Santiago, Chile](../../news/2026/12/2026-12-16_aws-direct-connect-announces-new-location-near-santiago-chile.md) `2026-12-16` [new-region] [security]
+- [AWS Quick extends trusted identity propagation to IAM-federated users](../../news/2026/12/2026-12-16_aws-quick-extends-trusted-identity-propagation-to-iam-federated-users.md) `2026-12-16` [new-region] [security] [ai-ml]
+- [Amazon DynamoDB caching is now available in the AWS European Sovereign Cloud](../../news/2026/12/2026-12-16_amazon-dynamodb-caching-is-now-available-in-the-aws-european-sovereign-cloud.md) `2026-12-16` [GA] [price-reduction] [new-region] [performance] [security]
+- [AWS Security Hub now includes core capabilities at no additional charge](../../news/2026/12/2026-12-16_aws-security-hub-now-includes-core-capabilities-at-no-additional-charge.md) `2026-12-16` [new-region] [security] [ai-ml]
