@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [Amazon CloudFront VPC origins now support NLBs with TLS listeners](../../news/2026/12/2026-12-16_amazon-cloudfront-vpc-origins-now-support-nlbs-with-tls-listeners.md) `2026-12-16` [price-reduction] [new-region] [security]
+- [Amazon CloudFront VPC origins now support NLBs with TLS listeners](../../news/2026/12/2026-12-17_amazon-cloudfront-vpc-origins-now-support-nlbs-with-tls-listeners.md) `2026-12-17` [price-reduction] [new-region] [security]

@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [Amazon FSx for NetApp ONTAP launches a new generation of file systems with up to 3.6x higher performance](../../news/2026/11/2026-11-22_amazon-fsx-for-netapp-ontap-launches-a-new-generation-of-file-systems-with-up-to.md) `2026-11-22` [GA] [new-region] [performance]
+- [Amazon FSx for OpenZFS now supports up to 16x more volumes per file system and up to 20x more user and group quotas per volume](../../news/2026/12/2026-12-17_amazon-fsx-for-openzfs-now-supports-up-to-16x-more-volumes-per-file-system-and-u.md) `2026-12-17` [price-reduction] [new-region] [performance]

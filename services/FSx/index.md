@@ -5,11 +5,11 @@ parent: Services
 
 # FSx — AWS 뉴스
 
-총 **1건** | 최근 업데이트: 2026-11-22
+총 **1건** | 최근 업데이트: 2026-12-17
 
 ---
 
 
 ## 2026
 
-- [Amazon FSx for NetApp ONTAP launches a new generation of file systems with up to 3.6x higher performance](../../news/2026/11/2026-11-22_amazon-fsx-for-netapp-ontap-launches-a-new-generation-of-file-systems-with-up-to.md) `2026-11-22`
+- [Amazon FSx for OpenZFS now supports up to 16x more volumes per file system and up to 20x more user and group quotas per volume](../../news/2026/12/2026-12-17_amazon-fsx-for-openzfs-now-supports-up-to-16x-more-volumes-per-file-system-and-u.md) `2026-12-17`

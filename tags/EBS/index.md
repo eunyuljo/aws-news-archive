@@ -6,7 +6,6 @@ nav_exclude: false
 
 # 태그: EBS
 
-총 2건
+총 1건
 
-- [Amazon Connect Customer provides real-time conversational analytics for end-customer self-service experiences](../../news/2026/12/2026-12-16_amazon-connect-customer-provides-real-time-conversational-analytics-for-end-cust.md) `2026-12-16` [new-region] [ai-ml]
-- [Amazon Connect Customer supports information extraction for customer emails](../../news/2026/12/2026-12-16_amazon-connect-customer-supports-information-extraction-for-customer-emails.md) `2026-12-16` [new-region] [performance]
+- [Amazon Connect Customer supports information extraction for customer emails](../../news/2026/12/2026-12-17_amazon-connect-customer-supports-information-extraction-for-customer-emails.md) `2026-12-17` [new-region] [performance]
