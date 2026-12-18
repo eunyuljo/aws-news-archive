@@ -5,11 +5,12 @@ parent: Services
 
 # SageMaker — AWS 뉴스
 
-총 **1건** | 최근 업데이트: 2026-12-16
+총 **2건** | 최근 업데이트: 2026-12-18
 
 ---
 
 
 ## 2026
 
-- [AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture](../../news/2026/12/2026-12-16_aws-ops-agent-adds-expertise-for-networking-ai-finops-and-architecture.md) `2026-12-16`
+- [Amazon SageMaker Flexible Training Plans now support training and inference on same capacity](../../news/2026/12/2026-12-18_amazon-sagemaker-flexible-training-plans-now-support-training-and-inference-on-s.md) `2026-12-18`
+- [Amazon SageMaker AI Flexible Training Plans now support cross-account sharing with AWS RAM](../../news/2026/12/2026-12-18_amazon-sagemaker-ai-flexible-training-plans-now-support-cross-account-sharing-wi.md) `2026-12-18`

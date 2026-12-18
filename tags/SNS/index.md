@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [AWS announces AWS Interconnect - last mile preview with Equinix](../../news/2026/11/2026-11-13_aws-announces-aws-interconnect-last-mile-preview-with-equinix.md) `2026-11-13` [GA] [preview] [new-region] [performance]
+- [Amazon SES now helps identify auto-replies in event notifications](../../news/2026/12/2026-12-18_amazon-ses-now-helps-identify-auto-replies-in-event-notifications.md) `2026-12-18` [new-region]

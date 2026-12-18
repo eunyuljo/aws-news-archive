@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [Amazon Connect Customer supports information extraction for customer emails](../../news/2026/12/2026-12-17_amazon-connect-customer-supports-information-extraction-for-customer-emails.md) `2026-12-17` [new-region] [performance]
+- [Amazon Connect Customer now supports persisted flow attributes](../../news/2026/12/2026-12-18_amazon-connect-customer-now-supports-persisted-flow-attributes.md) `2026-12-18` [new-region] [ai-ml]

@@ -6,6 +6,7 @@ nav_exclude: false
 
 # 태그: SageMaker
 
-총 1건
+총 2건
 
-- [AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture](../../news/2026/12/2026-12-16_aws-ops-agent-adds-expertise-for-networking-ai-finops-and-architecture.md) `2026-12-16` [preview] [price-reduction] [new-region] [ai-ml]
+- [Amazon SageMaker Flexible Training Plans now support training and inference on same capacity](../../news/2026/12/2026-12-18_amazon-sagemaker-flexible-training-plans-now-support-training-and-inference-on-s.md) `2026-12-18` [new-region] [ai-ml]
+- [Amazon SageMaker AI Flexible Training Plans now support cross-account sharing with AWS RAM](../../news/2026/12/2026-12-18_amazon-sagemaker-ai-flexible-training-plans-now-support-cross-account-sharing-wi.md) `2026-12-18` [new-region] [ai-ml]

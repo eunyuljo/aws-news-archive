@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [AWS WAF introduces simplified pricing](../../news/2026/11/2026-11-30_aws-waf-introduces-simplified-pricing.md) `2026-11-30` [price-reduction] [new-region] [security] [ai-ml]
+- [AWS WAF now detects Agentic Offensive Framework infrastructure](../../news/2026/12/2026-12-18_aws-waf-now-detects-agentic-offensive-framework-infrastructure.md) `2026-12-18` [new-region] [performance] [ai-ml]

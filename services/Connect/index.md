@@ -5,17 +5,18 @@ parent: Services
 
 # Connect — AWS 뉴스
 
-총 **7건** | 최근 업데이트: 2026-12-17
+총 **8건** | 최근 업데이트: 2026-12-18
 
 ---
 
 
 ## 2026
 
-- [AWS Direct Connect announces new location near Columbus, Ohio](../../news/2026/12/2026-12-17_aws-direct-connect-announces-new-location-near-columbus-ohio.md) `2026-12-17`
-- [AWS Direct Connect announces 100G expansion near Paris, France](../../news/2026/12/2026-12-17_aws-direct-connect-announces-100g-expansion-near-paris-france.md) `2026-12-17`
-- [AWS Service Availability Updates](../../news/2026/12/2026-12-17_aws-service-availability-updates.md) `2026-12-17`
-- [AWS Direct Connect announces new location near Santiago, Chile](../../news/2026/12/2026-12-17_aws-direct-connect-announces-new-location-near-santiago-chile.md) `2026-12-17`
-- [Amazon Connect Customer now supports automated evaluations in two new AWS Regions](../../news/2026/12/2026-12-17_amazon-connect-customer-now-supports-automated-evaluations-in-two-new-aws-region.md) `2026-12-17`
-- [Amazon Connect Customer now provides APIs to manage agent time-off requests and balances](../../news/2026/12/2026-12-17_amazon-connect-customer-now-provides-apis-to-manage-agent-time-off-requests-and-.md) `2026-12-17`
-- [Amazon WorkSpaces Applications introduces WorkSpaces network optimization](../../news/2026/12/2026-12-17_amazon-workspaces-applications-introduces-workspaces-network-optimization.md) `2026-12-17`
+- [AWS Service Availability Updates](../../news/2026/12/2026-12-18_aws-service-availability-updates.md) `2026-12-18`
+- [AWS Direct Connect announces new location near Santiago, Chile](../../news/2026/12/2026-12-18_aws-direct-connect-announces-new-location-near-santiago-chile.md) `2026-12-18`
+- [Amazon Connect Customer now supports automated evaluations in two new AWS Regions](../../news/2026/12/2026-12-18_amazon-connect-customer-now-supports-automated-evaluations-in-two-new-aws-region.md) `2026-12-18`
+- [Amazon Connect Customer now provides APIs to manage agent time-off requests and balances](../../news/2026/12/2026-12-18_amazon-connect-customer-now-provides-apis-to-manage-agent-time-off-requests-and-.md) `2026-12-18`
+- [Amazon WorkSpaces Applications introduces WorkSpaces network optimization](../../news/2026/12/2026-12-18_amazon-workspaces-applications-introduces-workspaces-network-optimization.md) `2026-12-18`
+- [Amazon Polly adds 6 new languages and eleven new voices to the Generative engine](../../news/2026/12/2026-12-18_amazon-polly-adds-6-new-languages-and-eleven-new-voices-to-the-generative-engine.md) `2026-12-18`
+- [Amazon WorkSpaces Applications adds storage connector re-authentication](../../news/2026/12/2026-12-18_amazon-workspaces-applications-adds-storage-connector-re-authentication.md) `2026-12-18`
+- [Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat](../../news/2026/12/2026-12-18_amazon-connect-customer-now-provides-visibility-into-ai-agent-traces-and-flow-lo.md) `2026-12-18`

@@ -5,11 +5,11 @@ parent: Services
 
 # SNS — AWS 뉴스
 
-총 **1건** | 최근 업데이트: 2026-11-13
+총 **1건** | 최근 업데이트: 2026-12-18
 
 ---
 
 
 ## 2026
 
-- [AWS announces AWS Interconnect - last mile preview with Equinix](../../news/2026/11/2026-11-13_aws-announces-aws-interconnect-last-mile-preview-with-equinix.md) `2026-11-13`
+- [Amazon SES now helps identify auto-replies in event notifications](../../news/2026/12/2026-12-18_amazon-ses-now-helps-identify-auto-replies-in-event-notifications.md) `2026-12-18`
