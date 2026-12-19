@@ -5,18 +5,20 @@ parent: Services
 
 # Connect — AWS 뉴스
 
-총 **8건** | 최근 업데이트: 2026-12-18
+총 **10건** | 최근 업데이트: 2026-12-19
 
 ---
 
 
 ## 2026
 
-- [AWS Service Availability Updates](../../news/2026/12/2026-12-18_aws-service-availability-updates.md) `2026-12-18`
-- [AWS Direct Connect announces new location near Santiago, Chile](../../news/2026/12/2026-12-18_aws-direct-connect-announces-new-location-near-santiago-chile.md) `2026-12-18`
-- [Amazon Connect Customer now supports automated evaluations in two new AWS Regions](../../news/2026/12/2026-12-18_amazon-connect-customer-now-supports-automated-evaluations-in-two-new-aws-region.md) `2026-12-18`
-- [Amazon Connect Customer now provides APIs to manage agent time-off requests and balances](../../news/2026/12/2026-12-18_amazon-connect-customer-now-provides-apis-to-manage-agent-time-off-requests-and-.md) `2026-12-18`
-- [Amazon WorkSpaces Applications introduces WorkSpaces network optimization](../../news/2026/12/2026-12-18_amazon-workspaces-applications-introduces-workspaces-network-optimization.md) `2026-12-18`
-- [Amazon Polly adds 6 new languages and eleven new voices to the Generative engine](../../news/2026/12/2026-12-18_amazon-polly-adds-6-new-languages-and-eleven-new-voices-to-the-generative-engine.md) `2026-12-18`
-- [Amazon WorkSpaces Applications adds storage connector re-authentication](../../news/2026/12/2026-12-18_amazon-workspaces-applications-adds-storage-connector-re-authentication.md) `2026-12-18`
-- [Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat](../../news/2026/12/2026-12-18_amazon-connect-customer-now-provides-visibility-into-ai-agent-traces-and-flow-lo.md) `2026-12-18`
+- [AWS Service Availability Updates](../../news/2026/12/2026-12-19_aws-service-availability-updates.md) `2026-12-19`
+- [AWS Direct Connect announces new location near Santiago, Chile](../../news/2026/12/2026-12-19_aws-direct-connect-announces-new-location-near-santiago-chile.md) `2026-12-19`
+- [Amazon Connect Customer now supports automated evaluations in two new AWS Regions](../../news/2026/12/2026-12-19_amazon-connect-customer-now-supports-automated-evaluations-in-two-new-aws-region.md) `2026-12-19`
+- [Amazon Connect Customer now provides APIs to manage agent time-off requests and balances](../../news/2026/12/2026-12-19_amazon-connect-customer-now-provides-apis-to-manage-agent-time-off-requests-and-.md) `2026-12-19`
+- [Amazon WorkSpaces Applications introduces WorkSpaces network optimization](../../news/2026/12/2026-12-19_amazon-workspaces-applications-introduces-workspaces-network-optimization.md) `2026-12-19`
+- [Amazon Polly adds 6 new languages and eleven new voices to the Generative engine](../../news/2026/12/2026-12-19_amazon-polly-adds-6-new-languages-and-eleven-new-voices-to-the-generative-engine.md) `2026-12-19`
+- [Amazon WorkSpaces Applications adds storage connector re-authentication](../../news/2026/12/2026-12-19_amazon-workspaces-applications-adds-storage-connector-re-authentication.md) `2026-12-19`
+- [Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat](../../news/2026/12/2026-12-19_amazon-connect-customer-now-provides-visibility-into-ai-agent-traces-and-flow-lo.md) `2026-12-19`
+- [AWS Interconnect - last mile launches partner discovery service](../../news/2026/12/2026-12-19_aws-interconnect-last-mile-launches-partner-discovery-service.md) `2026-12-19`
+- [Amazon Connect Customer Global Resiliency now moves customer first callbacks to linked AWS Region during a region switch](../../news/2026/12/2026-12-19_amazon-connect-customer-global-resiliency-now-moves-customer-first-callbacks-to-.md) `2026-12-19`
