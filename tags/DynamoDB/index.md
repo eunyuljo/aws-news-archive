@@ -8,5 +8,5 @@ nav_exclude: false
 
 총 2건
 
-- [Amazon DynamoDB global tables with multi-Region strong consistency now support converting single-Region tables with data](../../news/2026/12/2026-12-19_amazon-dynamodb-global-tables-with-multi-region-strong-consistency-now-support-c.md) `2026-12-19` [new-region] [performance]
-- [Amazon DynamoDB caching is now available in the AWS European Sovereign Cloud](../../news/2026/12/2026-12-19_amazon-dynamodb-caching-is-now-available-in-the-aws-european-sovereign-cloud.md) `2026-12-19` [GA] [price-reduction] [new-region] [performance] [security]
+- [Amazon DynamoDB global tables with multi-Region strong consistency now support converting single-Region tables with data](../../news/2026/12/2026-12-20_amazon-dynamodb-global-tables-with-multi-region-strong-consistency-now-support-c.md) `2026-12-20` [new-region] [performance]
+- [Amazon DynamoDB caching is now available in the AWS European Sovereign Cloud](../../news/2026/12/2026-12-20_amazon-dynamodb-caching-is-now-available-in-the-aws-european-sovereign-cloud.md) `2026-12-20` [GA] [price-reduction] [new-region] [performance] [security]

@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [Amazon OpenSearch Service multi-region failover expands to the AWS GovCloud (US) Regions](../../news/2026/12/2026-12-19_amazon-opensearch-service-multi-region-failover-expands-to-the-aws-govcloud-us-r.md) `2026-12-19` [GA] [new-region]
+- [Amazon OpenSearch Service multi-region failover expands to the AWS GovCloud (US) Regions](../../news/2026/12/2026-12-20_amazon-opensearch-service-multi-region-failover-expands-to-the-aws-govcloud-us-r.md) `2026-12-20` [GA] [new-region]

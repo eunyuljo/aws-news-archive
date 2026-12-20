@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [Amazon ECS Managed Instances now supports configuring Amazon EBS volume type, IOPS, and throughput](../../news/2026/12/2026-12-19_amazon-ecs-managed-instances-now-supports-configuring-amazon-ebs-volume-type-iop.md) `2026-12-19` [GA] [new-region] [performance]
+- [Amazon ECS Managed Instances now supports configuring Amazon EBS volume type, IOPS, and throughput](../../news/2026/12/2026-12-20_amazon-ecs-managed-instances-now-supports-configuring-amazon-ebs-volume-type-iop.md) `2026-12-20` [GA] [new-region] [performance]

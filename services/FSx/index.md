@@ -5,11 +5,11 @@ parent: Services
 
 # FSx — AWS 뉴스
 
-총 **1건** | 최근 업데이트: 2026-12-19
+총 **1건** | 최근 업데이트: 2026-12-20
 
 ---
 
 
 ## 2026
 
-- [Amazon FSx for OpenZFS now supports up to 16x more volumes per file system and up to 20x more user and group quotas per volume](../../news/2026/12/2026-12-19_amazon-fsx-for-openzfs-now-supports-up-to-16x-more-volumes-per-file-system-and-u.md) `2026-12-19`
+- [Amazon FSx for OpenZFS now supports up to 16x more volumes per file system and up to 20x more user and group quotas per volume](../../news/2026/12/2026-12-20_amazon-fsx-for-openzfs-now-supports-up-to-16x-more-volumes-per-file-system-and-u.md) `2026-12-20`

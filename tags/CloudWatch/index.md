@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [Amazon FSx for Lustre improves observability of automatic export and import with new Amazon CloudWatch metrics](../../news/2026/12/2026-12-19_amazon-fsx-for-lustre-improves-observability-of-automatic-export-and-import-with.md) `2026-12-19` [price-reduction] [new-region] [performance]
+- [Amazon FSx for Lustre improves observability of automatic export and import with new Amazon CloudWatch metrics](../../news/2026/12/2026-12-20_amazon-fsx-for-lustre-improves-observability-of-automatic-export-and-import-with.md) `2026-12-20` [price-reduction] [new-region] [performance]
