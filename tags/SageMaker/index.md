@@ -8,6 +8,6 @@ nav_exclude: false
 
 총 3건
 
-- [Amazon SageMaker Flexible Training Plans now support training and inference on same capacity](../../news/2026/12/2026-12-20_amazon-sagemaker-flexible-training-plans-now-support-training-and-inference-on-s.md) `2026-12-20` [new-region] [ai-ml]
-- [Amazon SageMaker AI Flexible Training Plans now support cross-account sharing with AWS RAM](../../news/2026/12/2026-12-20_amazon-sagemaker-ai-flexible-training-plans-now-support-cross-account-sharing-wi.md) `2026-12-20` [new-region] [ai-ml]
-- [SageMaker AI Inference Recommendations adds numeric performance targets](../../news/2026/12/2026-12-20_sagemaker-ai-inference-recommendations-adds-numeric-performance-targets.md) `2026-12-20` [GA] [price-reduction] [performance] [ai-ml]
+- [Amazon SageMaker Flexible Training Plans now support training and inference on same capacity](../../news/2026/12/2026-12-21_amazon-sagemaker-flexible-training-plans-now-support-training-and-inference-on-s.md) `2026-12-21` [new-region] [ai-ml]
+- [Amazon SageMaker AI Flexible Training Plans now support cross-account sharing with AWS RAM](../../news/2026/12/2026-12-21_amazon-sagemaker-ai-flexible-training-plans-now-support-cross-account-sharing-wi.md) `2026-12-21` [new-region] [ai-ml]
+- [SageMaker AI Inference Recommendations adds numeric performance targets](../../news/2026/12/2026-12-21_sagemaker-ai-inference-recommendations-adds-numeric-performance-targets.md) `2026-12-21` [GA] [price-reduction] [performance] [ai-ml]

@@ -6,15 +6,15 @@ has_children: true
 
 # AWS 서비스별 뉴스 인덱스
 
-최근 업데이트: 2026-12-20
+최근 업데이트: 2026-12-21
 
 ---
 
 | 서비스 | 뉴스 수 |
 |--------|---------|
-| [RDS](./RDS/index.md) | 17 |
+| [RDS](./RDS/index.md) | 18 |
 | [Connect](./Connect/index.md) | 10 |
-| [General](./General/index.md) | 9 |
+| [General](./General/index.md) | 10 |
 | [S3](./S3/index.md) | 8 |
 | [EC2](./EC2/index.md) | 7 |
 | [Lambda](./Lambda/index.md) | 6 |
@@ -22,9 +22,9 @@ has_children: true
 | [Bedrock](./Bedrock/index.md) | 4 |
 | [CloudFormation](./CloudFormation/index.md) | 4 |
 | [Config](./Config/index.md) | 4 |
-| [EKS](./EKS/index.md) | 4 |
-| [VPC](./VPC/index.md) | 4 |
+| [EKS](./EKS/index.md) | 3 |
 | [SageMaker](./SageMaker/index.md) | 3 |
+| [VPC](./VPC/index.md) | 3 |
 | [DynamoDB](./DynamoDB/index.md) | 2 |
 | [IAM](./IAM/index.md) | 2 |
 | [WAF](./WAF/index.md) | 2 |

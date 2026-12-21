@@ -8,9 +8,9 @@ nav_exclude: false
 
 총 6건
 
-- [AWS Resilience Hub adds three new capabilities](../../news/2026/12/2026-12-20_aws-resilience-hub-adds-three-new-capabilities.md) `2026-12-20` [new-region] [ai-ml]
-- [AWS CodeBuild now supports Lambda MicroVM compute](../../news/2026/12/2026-12-20_aws-codebuild-now-supports-lambda-microvm-compute.md) `2026-12-20` [GA] [new-region]
-- [Amazon SES Mail Manager now logs SMTP relay rejections](../../news/2026/12/2026-12-20_amazon-ses-mail-manager-now-logs-smtp-relay-rejections.md) `2026-12-20` [new-region]
-- [Amazon CloudWatch Logs subscription filters now support OpenTelemetry Protocol delivery](../../news/2026/12/2026-12-20_amazon-cloudwatch-logs-subscription-filters-now-support-opentelemetry-protocol-d.md) `2026-12-20` [new-region]
-- [AWS Lambda now supports layers with tag-based access control for all layer versions](../../news/2026/12/2026-12-20_aws-lambda-now-supports-layers-with-tag-based-access-control-for-all-layer-versi.md) `2026-12-20` [new-region] [security]
-- [AWS Lambda durable functions now supports stopping executions in bulk](../../news/2026/12/2026-12-20_aws-lambda-durable-functions-now-supports-stopping-executions-in-bulk.md) `2026-12-20` [GA] [preview] [price-reduction] [new-region] [ai-ml]
+- [AWS Resilience Hub adds three new capabilities](../../news/2026/12/2026-12-21_aws-resilience-hub-adds-three-new-capabilities.md) `2026-12-21` [new-region] [ai-ml]
+- [AWS CodeBuild now supports Lambda MicroVM compute](../../news/2026/12/2026-12-21_aws-codebuild-now-supports-lambda-microvm-compute.md) `2026-12-21` [GA] [new-region]
+- [Amazon SES Mail Manager now logs SMTP relay rejections](../../news/2026/12/2026-12-21_amazon-ses-mail-manager-now-logs-smtp-relay-rejections.md) `2026-12-21` [new-region]
+- [Amazon CloudWatch Logs subscription filters now support OpenTelemetry Protocol delivery](../../news/2026/12/2026-12-21_amazon-cloudwatch-logs-subscription-filters-now-support-opentelemetry-protocol-d.md) `2026-12-21` [new-region]
+- [AWS Lambda now supports layers with tag-based access control for all layer versions](../../news/2026/12/2026-12-21_aws-lambda-now-supports-layers-with-tag-based-access-control-for-all-layer-versi.md) `2026-12-21` [new-region] [security]
+- [AWS Lambda durable functions now supports stopping executions in bulk](../../news/2026/12/2026-12-21_aws-lambda-durable-functions-now-supports-stopping-executions-in-bulk.md) `2026-12-21` [GA] [preview] [price-reduction] [new-region] [ai-ml]
