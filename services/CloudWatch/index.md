@@ -5,11 +5,11 @@ parent: Services
 
 # CloudWatch — AWS 뉴스
 
-총 **1건** | 최근 업데이트: 2026-12-21
+총 **1건** | 최근 업데이트: 2026-12-22
 
 ---
 
 
 ## 2026
 
-- [Amazon FSx for Lustre improves observability of automatic export and import with new Amazon CloudWatch metrics](../../news/2026/12/2026-12-21_amazon-fsx-for-lustre-improves-observability-of-automatic-export-and-import-with.md) `2026-12-21`
+- [Amazon FSx for Lustre improves observability of automatic export and import with new Amazon CloudWatch metrics](../../news/2026/12/2026-12-22_amazon-fsx-for-lustre-improves-observability-of-automatic-export-and-import-with.md) `2026-12-22`
