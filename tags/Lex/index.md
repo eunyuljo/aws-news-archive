@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [AWS Deadline Cloud now supports multi-region fleets](../../news/2026/12/2026-12-22_aws-deadline-cloud-now-supports-multi-region-fleets.md) `2026-12-22` [new-region]
+- [AWS Deadline Cloud now supports multi-region fleets](../../news/2026/12/2026-12-23_aws-deadline-cloud-now-supports-multi-region-fleets.md) `2026-12-23` [new-region]

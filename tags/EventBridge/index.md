@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [Amazon Connect Customer now provides an event stream for agent time-off events](../../news/2026/12/2026-12-22_amazon-connect-customer-now-provides-an-event-stream-for-agent-time-off-events.md) `2026-12-22` [new-region]
+- [Amazon Connect Customer now provides an event stream for agent time-off events](../../news/2026/12/2026-12-23_amazon-connect-customer-now-provides-an-event-stream-for-agent-time-off-events.md) `2026-12-23` [new-region]

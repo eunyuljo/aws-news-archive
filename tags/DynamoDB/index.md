@@ -6,7 +6,6 @@ nav_exclude: false
 
 # 태그: DynamoDB
 
-총 2건
+총 1건
 
-- [Amazon DynamoDB global tables with multi-Region strong consistency now support converting single-Region tables with data](../../news/2026/12/2026-12-22_amazon-dynamodb-global-tables-with-multi-region-strong-consistency-now-support-c.md) `2026-12-22` [new-region] [performance]
-- [Amazon DynamoDB caching is now available in the AWS European Sovereign Cloud](../../news/2026/12/2026-12-22_amazon-dynamodb-caching-is-now-available-in-the-aws-european-sovereign-cloud.md) `2026-12-22` [GA] [price-reduction] [new-region] [performance] [security]
+- [Amazon DynamoDB caching is now available in the AWS European Sovereign Cloud](../../news/2026/12/2026-12-23_amazon-dynamodb-caching-is-now-available-in-the-aws-european-sovereign-cloud.md) `2026-12-23` [GA] [price-reduction] [new-region] [performance] [security]

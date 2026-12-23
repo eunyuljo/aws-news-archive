@@ -6,7 +6,8 @@ nav_exclude: false
 
 # 태그: WAF
 
-총 2건
+총 3건
 
-- [AWS WAF now detects Agentic Offensive Framework infrastructure](../../news/2026/12/2026-12-22_aws-waf-now-detects-agentic-offensive-framework-infrastructure.md) `2026-12-22` [new-region] [performance] [ai-ml]
-- [AWS WAF introduces granular IP category labels for anonymization sources](../../news/2026/12/2026-12-22_aws-waf-introduces-granular-ip-category-labels-for-anonymization-sources.md) `2026-12-22` [new-region]
+- [AWS WAF now detects Agentic Offensive Framework infrastructure](../../news/2026/12/2026-12-23_aws-waf-now-detects-agentic-offensive-framework-infrastructure.md) `2026-12-23` [new-region] [performance] [ai-ml]
+- [AWS WAF introduces granular IP category labels for anonymization sources](../../news/2026/12/2026-12-23_aws-waf-introduces-granular-ip-category-labels-for-anonymization-sources.md) `2026-12-23` [new-region]
+- [AWS Network Security Manager is now available in AWS GovCloud (US) Regions](../../news/2026/12/2026-12-23_aws-network-security-manager-is-now-available-in-aws-govcloud-us-regions.md) `2026-12-23` [GA] [new-region] [security]

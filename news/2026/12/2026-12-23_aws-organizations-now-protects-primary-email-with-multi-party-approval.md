@@ -1,0 +1,25 @@
+---
+title: "AWS Organizations now protects primary email with multi-party approval"
+date: "2026-12-23"
+service: "IAM"
+link: "https://aws.amazon.com/about-aws/whats-new/2026/12/multi-party-approval-primary-email/"
+tags: ["IAM", "2026", "GA", "price-reduction", "new-region", "security"]
+nav_exclude: true
+---
+
+# AWS Organizations now protects primary email with multi-party approval
+
+**날짜:** 2026년 12월 23일
+**서비스:** IAM
+**링크:** https://aws.amazon.com/about-aws/whats-new/2026/12/multi-party-approval-primary-email/
+
+## 내용
+
+AWS Organizations now supports Multi-party approval for changes to the primary email address of your organizations’s management account. Until now, only the root user could change this email address, so whoever held the root user credentials could change it alone. With this launch, customers can initiate the change of the primary email address from the root user or IAM role with the appropriate permissions, configure an approval team of AWS IAM Identity Center users, and require multiple approvals before the primary email address is updated. 
+By enabling multi-party approval for primary email protection, the requester initiating the change will verify the email and the Multi-party approval will automatically start an approval session, notifying the approval team. If the approval team approves the request, the change takes effect automatically; if the team doesn't approve within 24 hours, the primary email address stays the same. This native AWS solution provides audit trails of all approval requests and actions, reducing reliance on external security tools while following AWS best practices of least privilege. 
+This feature is available in all AWS commercial regions at no additional cost.&nbsp; 
+To learn more, visit the AWS Multi-party approval documentation.
+
+## 핵심 요약
+
+요약 미지원

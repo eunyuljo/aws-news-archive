@@ -5,15 +5,14 @@ parent: Services
 
 # Lambda — AWS 뉴스
 
-총 **5건** | 최근 업데이트: 2026-12-22
+총 **4건** | 최근 업데이트: 2026-12-23
 
 ---
 
 
 ## 2026
 
-- [AWS CodeBuild now supports Lambda MicroVM compute](../../news/2026/12/2026-12-22_aws-codebuild-now-supports-lambda-microvm-compute.md) `2026-12-22`
-- [Amazon SES Mail Manager now logs SMTP relay rejections](../../news/2026/12/2026-12-22_amazon-ses-mail-manager-now-logs-smtp-relay-rejections.md) `2026-12-22`
-- [Amazon CloudWatch Logs subscription filters now support OpenTelemetry Protocol delivery](../../news/2026/12/2026-12-22_amazon-cloudwatch-logs-subscription-filters-now-support-opentelemetry-protocol-d.md) `2026-12-22`
-- [AWS Lambda now supports layers with tag-based access control for all layer versions](../../news/2026/12/2026-12-22_aws-lambda-now-supports-layers-with-tag-based-access-control-for-all-layer-versi.md) `2026-12-22`
-- [AWS Lambda durable functions now supports stopping executions in bulk](../../news/2026/12/2026-12-22_aws-lambda-durable-functions-now-supports-stopping-executions-in-bulk.md) `2026-12-22`
+- [Amazon SES Mail Manager now logs SMTP relay rejections](../../news/2026/12/2026-12-23_amazon-ses-mail-manager-now-logs-smtp-relay-rejections.md) `2026-12-23`
+- [Amazon CloudWatch Logs subscription filters now support OpenTelemetry Protocol delivery](../../news/2026/12/2026-12-23_amazon-cloudwatch-logs-subscription-filters-now-support-opentelemetry-protocol-d.md) `2026-12-23`
+- [AWS Lambda now supports layers with tag-based access control for all layer versions](../../news/2026/12/2026-12-23_aws-lambda-now-supports-layers-with-tag-based-access-control-for-all-layer-versi.md) `2026-12-23`
+- [AWS Lambda durable functions now supports stopping executions in bulk](../../news/2026/12/2026-12-23_aws-lambda-durable-functions-now-supports-stopping-executions-in-bulk.md) `2026-12-23`
