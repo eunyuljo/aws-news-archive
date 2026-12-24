@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster](../../news/2026/12/2026-12-23_apache-iceberg-materialized-views-now-build-entire-data-lake-pipelines-in-sql-an.md) `2026-12-23` [price-reduction] [new-region] [performance]
+- [Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster](../../news/2026/12/2026-12-24_apache-iceberg-materialized-views-now-build-entire-data-lake-pipelines-in-sql-an.md) `2026-12-24` [price-reduction] [new-region] [performance]
