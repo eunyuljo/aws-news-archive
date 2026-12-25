@@ -5,26 +5,27 @@ parent: Services
 
 # RDS — AWS 뉴스
 
-총 **16건** | 최근 업데이트: 2026-12-24
+총 **17건** | 최근 업데이트: 2026-12-25
 
 ---
 
 
 ## 2026
 
-- [Amazon RDS simplifies encryption changes and cross-account snapshot restores](../../news/2026/12/2026-12-24_amazon-rds-simplifies-encryption-changes-and-cross-account-snapshot-restores.md) `2026-12-24`
-- [Amazon ElastiCache now supports Valkey 9.2](../../news/2026/12/2026-12-24_amazon-elasticache-now-supports-valkey-92.md) `2026-12-24`
-- [Amazon RDS for MariaDB supports MariaDB minor version 10.11.20, 11.4.14, 11.8.10, and 12.3.4](../../news/2026/12/2026-12-24_amazon-rds-for-mariadb-supports-mariadb-minor-version-101120-11414-11810-and-123.md) `2026-12-24`
-- [AWS Identity and Access Management launches Cross Organization Delegation and Access](../../news/2026/12/2026-12-24_aws-identity-and-access-management-launches-cross-organization-delegation-and-ac.md) `2026-12-24`
-- [Amazon RDS for Db2 now supports CloudWatch Database Insights](../../news/2026/12/2026-12-24_amazon-rds-for-db2-now-supports-cloudwatch-database-insights.md) `2026-12-24`
-- [Announcing database cluster groups for Amazon Aurora PostgreSQL (Preview)](../../news/2026/12/2026-12-24_announcing-database-cluster-groups-for-amazon-aurora-postgresql-preview.md) `2026-12-24`
-- [Amazon CloudWatch now supports AWS Config configuration items](../../news/2026/12/2026-12-24_amazon-cloudwatch-now-supports-aws-config-configuration-items.md) `2026-12-24`
-- [Amazon RDS for Oracle now supports the December 2026 Monthly Recommended Patch](../../news/2026/12/2026-12-24_amazon-rds-for-oracle-now-supports-the-december-2026-monthly-recommended-patch.md) `2026-12-24`
-- [Amazon SES now supports automatic domain verification with Domain Connect](../../news/2026/12/2026-12-24_amazon-ses-now-supports-automatic-domain-verification-with-domain-connect.md) `2026-12-24`
-- [Amazon RDS for Db2 now supports major version upgrades to Db2 12.1](../../news/2026/12/2026-12-24_amazon-rds-for-db2-now-supports-major-version-upgrades-to-db2-121.md) `2026-12-24`
-- [AWS Clean Rooms supports larger worker types up to 32 vCPU for PySpark](../../news/2026/12/2026-12-24_aws-clean-rooms-supports-larger-worker-types-up-to-32-vcpu-for-pyspark.md) `2026-12-24`
-- [OpenAI Voyager program is now available to AWS customers in gated preview](../../news/2026/12/2026-12-24_openai-voyager-program-is-now-available-to-aws-customers-in-gated-preview.md) `2026-12-24`
-- [Amazon RDS Custom now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server](../../news/2026/12/2026-12-24_amazon-rds-custom-now-supports-the-latest-cumulative-update-and-gdr-updates-for-.md) `2026-12-24`
-- [Amazon RDS for PostgreSQL announces Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202](../../news/2026/12/2026-12-24_amazon-rds-for-postgresql-announces-extended-support-minor-versions-1323-rds2026.md) `2026-12-24`
-- [AWS Systems Manager Quick Setup is now available in 15 additional AWS Regions](../../news/2026/12/2026-12-24_aws-systems-manager-quick-setup-is-now-available-in-15-additional-aws-regions.md) `2026-12-24`
-- [Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference](../../news/2026/12/2026-12-24_claude-fable-52-and-mythos-52-now-available-on-amazon-bedrock-with-eu-cross-regi.md) `2026-12-24`
+- [Amazon RDS simplifies encryption changes and cross-account snapshot restores](../../news/2026/12/2026-12-25_amazon-rds-simplifies-encryption-changes-and-cross-account-snapshot-restores.md) `2026-12-25`
+- [Amazon ElastiCache now supports Valkey 9.2](../../news/2026/12/2026-12-25_amazon-elasticache-now-supports-valkey-92.md) `2026-12-25`
+- [Amazon RDS for MariaDB supports MariaDB minor version 10.11.20, 11.4.14, 11.8.10, and 12.3.4](../../news/2026/12/2026-12-25_amazon-rds-for-mariadb-supports-mariadb-minor-version-101120-11414-11810-and-123.md) `2026-12-25`
+- [AWS Identity and Access Management launches Cross Organization Delegation and Access](../../news/2026/12/2026-12-25_aws-identity-and-access-management-launches-cross-organization-delegation-and-ac.md) `2026-12-25`
+- [Amazon RDS for Db2 now supports CloudWatch Database Insights](../../news/2026/12/2026-12-25_amazon-rds-for-db2-now-supports-cloudwatch-database-insights.md) `2026-12-25`
+- [Announcing database cluster groups for Amazon Aurora PostgreSQL (Preview)](../../news/2026/12/2026-12-25_announcing-database-cluster-groups-for-amazon-aurora-postgresql-preview.md) `2026-12-25`
+- [Amazon CloudWatch now supports AWS Config configuration items](../../news/2026/12/2026-12-25_amazon-cloudwatch-now-supports-aws-config-configuration-items.md) `2026-12-25`
+- [Amazon RDS for Oracle now supports the December 2026 Monthly Recommended Patch](../../news/2026/12/2026-12-25_amazon-rds-for-oracle-now-supports-the-december-2026-monthly-recommended-patch.md) `2026-12-25`
+- [Amazon SES now supports automatic domain verification with Domain Connect](../../news/2026/12/2026-12-25_amazon-ses-now-supports-automatic-domain-verification-with-domain-connect.md) `2026-12-25`
+- [Amazon RDS for Db2 now supports major version upgrades to Db2 12.1](../../news/2026/12/2026-12-25_amazon-rds-for-db2-now-supports-major-version-upgrades-to-db2-121.md) `2026-12-25`
+- [AWS Clean Rooms supports larger worker types up to 32 vCPU for PySpark](../../news/2026/12/2026-12-25_aws-clean-rooms-supports-larger-worker-types-up-to-32-vcpu-for-pyspark.md) `2026-12-25`
+- [OpenAI Voyager program is now available to AWS customers in gated preview](../../news/2026/12/2026-12-25_openai-voyager-program-is-now-available-to-aws-customers-in-gated-preview.md) `2026-12-25`
+- [Amazon RDS Custom now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server](../../news/2026/12/2026-12-25_amazon-rds-custom-now-supports-the-latest-cumulative-update-and-gdr-updates-for-.md) `2026-12-25`
+- [Amazon RDS for PostgreSQL announces Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202](../../news/2026/12/2026-12-25_amazon-rds-for-postgresql-announces-extended-support-minor-versions-1323-rds2026.md) `2026-12-25`
+- [AWS Systems Manager Quick Setup is now available in 15 additional AWS Regions](../../news/2026/12/2026-12-25_aws-systems-manager-quick-setup-is-now-available-in-15-additional-aws-regions.md) `2026-12-25`
+- [Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference](../../news/2026/12/2026-12-25_claude-fable-52-and-mythos-52-now-available-on-amazon-bedrock-with-eu-cross-regi.md) `2026-12-25`
+- [Amazon RDS now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server](../../news/2026/12/2026-12-25_amazon-rds-now-supports-the-latest-cumulative-update-and-gdr-updates-for-microso.md) `2026-12-25`

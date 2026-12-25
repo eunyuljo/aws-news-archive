@@ -6,16 +6,16 @@ has_children: true
 
 # AWS 서비스별 뉴스 인덱스
 
-최근 업데이트: 2026-12-24
+최근 업데이트: 2026-12-25
 
 ---
 
 | 서비스 | 뉴스 수 |
 |--------|---------|
-| [RDS](./RDS/index.md) | 16 |
-| [EC2](./EC2/index.md) | 15 |
-| [General](./General/index.md) | 11 |
-| [Connect](./Connect/index.md) | 9 |
+| [RDS](./RDS/index.md) | 17 |
+| [EC2](./EC2/index.md) | 16 |
+| [General](./General/index.md) | 10 |
+| [Connect](./Connect/index.md) | 8 |
 | [Config](./Config/index.md) | 6 |
 | [S3](./S3/index.md) | 6 |
 | [Aurora](./Aurora/index.md) | 4 |

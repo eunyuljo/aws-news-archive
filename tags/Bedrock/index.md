@@ -8,6 +8,6 @@ nav_exclude: false
 
 총 3건
 
-- [Amazon Bedrock adds Claude Opus 5.5 in-region support in South Korea (Seoul)](../../news/2026/12/2026-12-24_amazon-bedrock-adds-claude-opus-55-in-region-support-in-south-korea-seoul.md) `2026-12-24` [price-reduction] [new-region] [ai-ml]
-- [Claude Sonnet 5.6 and Claude Opus 5.6 are now available on AWS](../../news/2026/12/2026-12-24_claude-sonnet-56-and-claude-opus-56-are-now-available-on-aws.md) `2026-12-24` [GA] [price-reduction] [new-region]
-- [Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)](../../news/2026/12/2026-12-24_claude-sonnet-56-and-claude-opus-56-are-now-available-on-amazon-bedrock-in-aws-g.md) `2026-12-24` [GA] [price-reduction] [new-region]
+- [Amazon Bedrock adds Claude Opus 5.5 in-region support in South Korea (Seoul)](../../news/2026/12/2026-12-25_amazon-bedrock-adds-claude-opus-55-in-region-support-in-south-korea-seoul.md) `2026-12-25` [price-reduction] [new-region] [ai-ml]
+- [Claude Sonnet 5.6 and Claude Opus 5.6 are now available on AWS](../../news/2026/12/2026-12-25_claude-sonnet-56-and-claude-opus-56-are-now-available-on-aws.md) `2026-12-25` [GA] [price-reduction] [new-region]
+- [Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)](../../news/2026/12/2026-12-25_claude-sonnet-56-and-claude-opus-56-are-now-available-on-amazon-bedrock-in-aws-g.md) `2026-12-25` [GA] [price-reduction] [new-region]
