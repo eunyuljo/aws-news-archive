@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [Amazon DynamoDB caching is now available in the AWS European Sovereign Cloud](../../news/2026/12/2026-12-25_amazon-dynamodb-caching-is-now-available-in-the-aws-european-sovereign-cloud.md) `2026-12-25` [GA] [price-reduction] [new-region] [performance] [security]
+- [Amazon DynamoDB caching is now available in the AWS European Sovereign Cloud](../../news/2026/12/2026-12-26_amazon-dynamodb-caching-is-now-available-in-the-aws-european-sovereign-cloud.md) `2026-12-26` [GA] [price-reduction] [new-region] [performance] [security]
