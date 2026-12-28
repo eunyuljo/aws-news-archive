@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [AWS Continuum for penetration testing now includes post-quantum TLS checks](../../news/2026/12/2026-12-27_aws-continuum-for-penetration-testing-now-includes-post-quantum-tls-checks.md) `2026-12-27` [new-region] [security]
+- [AWS Continuum for penetration testing now includes post-quantum TLS checks](../../news/2026/12/2026-12-28_aws-continuum-for-penetration-testing-now-includes-post-quantum-tls-checks.md) `2026-12-28` [new-region] [security]

@@ -6,18 +6,18 @@ has_children: true
 
 # AWS 서비스별 뉴스 인덱스
 
-최근 업데이트: 2026-12-27
+최근 업데이트: 2026-12-28
 
 ---
 
 | 서비스 | 뉴스 수 |
 |--------|---------|
-| [RDS](./RDS/index.md) | 17 |
+| [RDS](./RDS/index.md) | 18 |
 | [EC2](./EC2/index.md) | 16 |
 | [General](./General/index.md) | 10 |
 | [Connect](./Connect/index.md) | 8 |
 | [Config](./Config/index.md) | 6 |
-| [S3](./S3/index.md) | 6 |
+| [S3](./S3/index.md) | 5 |
 | [Aurora](./Aurora/index.md) | 4 |
 | [CloudFormation](./CloudFormation/index.md) | 4 |
 | [Bedrock](./Bedrock/index.md) | 3 |

@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [AWS Security Hub now includes core capabilities at no additional charge](../../news/2026/12/2026-12-27_aws-security-hub-now-includes-core-capabilities-at-no-additional-charge.md) `2026-12-27` [new-region] [security] [ai-ml]
+- [AWS Security Hub now includes core capabilities at no additional charge](../../news/2026/12/2026-12-28_aws-security-hub-now-includes-core-capabilities-at-no-additional-charge.md) `2026-12-28` [new-region] [security] [ai-ml]
