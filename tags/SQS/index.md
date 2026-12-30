@@ -8,4 +8,4 @@ nav_exclude: false
 
 총 1건
 
-- [Amazon SQS now supports up to 100 message attributes](../../news/2026/12/2026-12-29_amazon-sqs-now-supports-up-to-100-message-attributes.md) `2026-12-29` [new-region]
+- [Amazon SQS now supports up to 100 message attributes](../../news/2026/12/2026-12-30_amazon-sqs-now-supports-up-to-100-message-attributes.md) `2026-12-30` [new-region]
