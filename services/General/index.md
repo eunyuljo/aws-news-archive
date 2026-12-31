@@ -5,20 +5,20 @@ parent: Services
 
 # General — AWS 뉴스
 
-총 **10건** | 최근 업데이트: 2026-12-30
+총 **10건** | 최근 업데이트: 2026-12-31
 
 ---
 
 
 ## 2026
 
-- [AWS Partner Central now supports AWS Marketplace disbursement settings](../../news/2026/12/2026-12-30_aws-partner-central-now-supports-aws-marketplace-disbursement-settings.md) `2026-12-30`
-- [AWS Marketplace sellers can now set a custom disbursement frequency](../../news/2026/12/2026-12-30_aws-marketplace-sellers-can-now-set-a-custom-disbursement-frequency.md) `2026-12-30`
-- [Amazon SES introduces a health page in Virtual Deliverability Manager](../../news/2026/12/2026-12-30_amazon-ses-introduces-a-health-page-in-virtual-deliverability-manager.md) `2026-12-30`
-- [AWS Deadline Cloud now supports ComfyUI](../../news/2026/12/2026-12-30_aws-deadline-cloud-now-supports-comfyui.md) `2026-12-30`
-- [AWS announces Payment Threshold to help customers anticipate unexpected charges](../../news/2026/12/2026-12-30_aws-announces-payment-threshold-to-help-customers-anticipate-unexpected-charges.md) `2026-12-30`
-- [AWS Payment Cryptography now available in Asia Pacific (New Zealand)](../../news/2026/12/2026-12-30_aws-payment-cryptography-now-available-in-asia-pacific-new-zealand.md) `2026-12-30`
-- [AWS Deadline Cloud now includes idle worker costs in usage explorer and budget manager](../../news/2026/12/2026-12-30_aws-deadline-cloud-now-includes-idle-worker-costs-in-usage-explorer-and-budget-m.md) `2026-12-30`
-- [AWS Account Management now supports self-service account reopening](../../news/2026/12/2026-12-30_aws-account-management-now-supports-self-service-account-reopening.md) `2026-12-30`
-- [New AWS experience now places builders in four additional AWS Regions](../../news/2026/12/2026-12-30_new-aws-experience-now-places-builders-in-four-additional-aws-regions.md) `2026-12-30`
-- [Upgrade Bring Your Own License (BYOL) WorkSpaces in place](../../news/2026/12/2026-12-30_upgrade-bring-your-own-license-byol-workspaces-in-place.md) `2026-12-30`
+- [AWS Partner Central now supports AWS Marketplace disbursement settings](../../news/2026/12/2026-12-31_aws-partner-central-now-supports-aws-marketplace-disbursement-settings.md) `2026-12-31`
+- [AWS Marketplace sellers can now set a custom disbursement frequency](../../news/2026/12/2026-12-31_aws-marketplace-sellers-can-now-set-a-custom-disbursement-frequency.md) `2026-12-31`
+- [Amazon SES introduces a health page in Virtual Deliverability Manager](../../news/2026/12/2026-12-31_amazon-ses-introduces-a-health-page-in-virtual-deliverability-manager.md) `2026-12-31`
+- [AWS Deadline Cloud now supports ComfyUI](../../news/2026/12/2026-12-31_aws-deadline-cloud-now-supports-comfyui.md) `2026-12-31`
+- [AWS announces Payment Threshold to help customers anticipate unexpected charges](../../news/2026/12/2026-12-31_aws-announces-payment-threshold-to-help-customers-anticipate-unexpected-charges.md) `2026-12-31`
+- [AWS Payment Cryptography now available in Asia Pacific (New Zealand)](../../news/2026/12/2026-12-31_aws-payment-cryptography-now-available-in-asia-pacific-new-zealand.md) `2026-12-31`
+- [AWS Deadline Cloud now includes idle worker costs in usage explorer and budget manager](../../news/2026/12/2026-12-31_aws-deadline-cloud-now-includes-idle-worker-costs-in-usage-explorer-and-budget-m.md) `2026-12-31`
+- [AWS Account Management now supports self-service account reopening](../../news/2026/12/2026-12-31_aws-account-management-now-supports-self-service-account-reopening.md) `2026-12-31`
+- [New AWS experience now places builders in four additional AWS Regions](../../news/2026/12/2026-12-31_new-aws-experience-now-places-builders-in-four-additional-aws-regions.md) `2026-12-31`
+- [Upgrade Bring Your Own License (BYOL) WorkSpaces in place](../../news/2026/12/2026-12-31_upgrade-bring-your-own-license-byol-workspaces-in-place.md) `2026-12-31`

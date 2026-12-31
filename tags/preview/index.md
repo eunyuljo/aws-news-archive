@@ -8,7 +8,7 @@ nav_exclude: false
 
 총 4건
 
-- [Announcing database cluster groups for Amazon Aurora PostgreSQL (Preview)](../../news/2026/12/2026-12-30_announcing-database-cluster-groups-for-amazon-aurora-postgresql-preview.md) `2026-12-30` [preview] [price-reduction] [new-region]
-- [AWS Lambda durable functions now supports stopping executions in bulk](../../news/2026/12/2026-12-30_aws-lambda-durable-functions-now-supports-stopping-executions-in-bulk.md) `2026-12-30` [GA] [preview] [price-reduction] [new-region] [ai-ml]
-- [Daybreak Red: GPT-6.2 Cyber from OpenAI is now available on Amazon Bedrock](../../news/2026/12/2026-12-30_daybreak-red-gpt-62-cyber-from-openai-is-now-available-on-amazon-bedrock.md) `2026-12-30` [GA] [preview] [new-region] [security] [ai-ml]
-- [OpenAI Voyager program is now available to AWS customers in gated preview](../../news/2026/12/2026-12-30_openai-voyager-program-is-now-available-to-aws-customers-in-gated-preview.md) `2026-12-30` [GA] [preview] [ai-ml]
+- [Announcing database cluster groups for Amazon Aurora PostgreSQL (Preview)](../../news/2026/12/2026-12-31_announcing-database-cluster-groups-for-amazon-aurora-postgresql-preview.md) `2026-12-31` [preview] [price-reduction] [new-region]
+- [AWS Lambda durable functions now supports stopping executions in bulk](../../news/2026/12/2026-12-31_aws-lambda-durable-functions-now-supports-stopping-executions-in-bulk.md) `2026-12-31` [GA] [preview] [price-reduction] [new-region] [ai-ml]
+- [Daybreak Red: GPT-6.2 Cyber from OpenAI is now available on Amazon Bedrock](../../news/2026/12/2026-12-31_daybreak-red-gpt-62-cyber-from-openai-is-now-available-on-amazon-bedrock.md) `2026-12-31` [GA] [preview] [new-region] [security] [ai-ml]
+- [OpenAI Voyager program is now available to AWS customers in gated preview](../../news/2026/12/2026-12-31_openai-voyager-program-is-now-available-to-aws-customers-in-gated-preview.md) `2026-12-31` [GA] [preview] [ai-ml]
