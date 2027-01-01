@@ -6,7 +6,7 @@ has_children: true
 
 # AWS 서비스별 뉴스 인덱스
 
-최근 업데이트: 2026-12-31
+최근 업데이트: 2027-01-01
 
 ---
 
@@ -15,12 +15,12 @@ has_children: true
 | [RDS](./RDS/index.md) | 19 |
 | [EC2](./EC2/index.md) | 17 |
 | [General](./General/index.md) | 10 |
-| [Config](./Config/index.md) | 8 |
-| [Connect](./Connect/index.md) | 7 |
+| [Connect](./Connect/index.md) | 8 |
+| [Config](./Config/index.md) | 7 |
 | [S3](./S3/index.md) | 6 |
 | [Aurora](./Aurora/index.md) | 4 |
+| [Bedrock](./Bedrock/index.md) | 4 |
 | [CloudFormation](./CloudFormation/index.md) | 4 |
-| [Bedrock](./Bedrock/index.md) | 3 |
 | [EBS](./EBS/index.md) | 3 |
 | [SageMaker](./SageMaker/index.md) | 3 |
 | [VPC](./VPC/index.md) | 3 |
@@ -28,7 +28,6 @@ has_children: true
 | [IAM](./IAM/index.md) | 2 |
 | [Lambda](./Lambda/index.md) | 2 |
 | [APIGateway](./APIGateway/index.md) | 1 |
-| [ECS](./ECS/index.md) | 1 |
 | [FSx](./FSx/index.md) | 1 |
 | [Glue](./Glue/index.md) | 1 |
 | [SNS](./SNS/index.md) | 1 |

@@ -22,8 +22,8 @@ aws-news-archive/
 ## 통계
 
 - **전체 뉴스:** 100건
-- **수집 서비스:** 21개
-- **마지막 업데이트:** 2026-12-31 17:02 UTC
+- **수집 서비스:** 20개
+- **마지막 업데이트:** 2027-01-01 17:13 UTC
 
 ## 많이 업데이트된 서비스 TOP 5
 
@@ -32,8 +32,8 @@ aws-news-archive/
 | [RDS](./services/RDS/index.md) | 19 |
 | [EC2](./services/EC2/index.md) | 17 |
 | [General](./services/General/index.md) | 10 |
-| [Config](./services/Config/index.md) | 8 |
-| [Connect](./services/Connect/index.md) | 7 |
+| [Connect](./services/Connect/index.md) | 8 |
+| [Config](./services/Config/index.md) | 7 |
 
 ## 전체 서비스 목록
 
